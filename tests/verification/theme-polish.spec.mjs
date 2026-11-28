@@ -194,7 +194,7 @@ test('@theme-polish fictional psychology concept discloses its identity and acce
       await page.addStyleTag({ content: '*,*::before,*::after{animation:none!important;transition:none!important}.fade-in-up{opacity:1!important;transform:none!important}' });
       await page.evaluate(() => document.fonts.ready);
       await waitForImages(page.locator('img'));
-      await expect(page.locator('.concept-notice')).toContainText('A fictional practice.');
+      await expect(page.locator('.concept-notice')).toContainText('FrontDoor Health preview · Illustrative practice site (not an active clinic).');
       await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', 'noindex, nofollow');
       if (!route) await expect(page.locator('h1')).toHaveText(config.hero.title);
       if (route.startsWith('providers/')) await expect(page.locator('h1')).toHaveText(config.providers.find(provider => route === `providers/${provider.slug}/`).name);

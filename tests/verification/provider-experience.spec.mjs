@@ -32,7 +32,7 @@ test('@provider-experience Westlake fictional pages retain disclosures, disabled
       await page.evaluate(() => document.fonts.ready);
       await waitForImages(page.locator('img'));
       await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', 'noindex, nofollow');
-      await expect(page.getByRole('complementary', { name: 'Website concept disclosure' })).toContainText('A fictional practice.');
+      await expect(page.getByRole('complementary', { name: 'Website concept disclosure' })).toContainText('FrontDoor Health preview · Illustrative practice site (not an active clinic).');
       const schemaTypes = await page.locator('script[type="application/ld+json"]').evaluateAll(scripts => scripts.map(script => JSON.parse(script.textContent)['@type']));
       expect(schemaTypes.every(type => type === 'WebPage')).toBe(true);
       await expect(page.locator('a[href^="tel:"], a[href^="mailto:"], [data-copy-email], [data-frontdoor-cta="phone"], [data-frontdoor-cta="newPatient"], [data-frontdoor-cta="existingPatient"]')).toHaveCount(0);
