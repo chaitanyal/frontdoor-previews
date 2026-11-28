@@ -6,8 +6,8 @@ import MarketingLayout from '../../../../layouts/MarketingLayout.astro';
 import { loadMarketingData, marketingCanonical } from '../../../../lib/marketing-data.mjs';
 
 const { marketing } = await loadMarketingData(process.cwd());
-const title = 'Mental Health Websites & Launch Package | FrontDoor Health';
-const description = 'FrontDoor Health writes, designs, and maintains websites for solo and group mental health practices. Explore examples, compare prices, and request your free preview.';
+const title = 'Custom Website for Your Mental Health Practice | FrontDoor Health';
+const description = 'Get a custom website for your mental health practice. FrontDoor Health handles copy, design, launch, and maintenance. Request your free preview.';
 const canonical = marketingCanonical(marketing, 'mental-health-website-design');
 const examples = [
   {
@@ -63,19 +63,19 @@ const faqs = [
   jsonLd={{
     '@context': 'https://schema.org',
     '@type': 'Service',
-    name: 'Online launch package for mental health practices',
+    name: 'Custom website for your mental health practice',
     serviceType: 'Website design, domain setup, business profile setup, search visibility, hosting, and maintenance',
     description,
     url: canonical,
     provider: { '@type': 'Organization', name: 'FrontDoor Health', url: marketingCanonical(marketing) },
   }}
 >
-  <HomeHeader homeHref="../" assetPrefix=".." previewLabel="Get a free preview" sectionLabel="Packages and pricing" />
+  <HomeHeader homeHref="../" assetPrefix=".." previewLabel="Get Your Free Preview" sectionLabel="" />
   <main id="main-content" tabindex="-1">
     <section class="overflow-hidden bg-warm-100 px-5 pb-8 pt-10 lg:px-8 lg:pb-10 lg:pt-20">
       <div class="mx-auto grid max-w-7xl gap-y-5 lg:grid-cols-[1fr_1fr] lg:gap-x-16">
         <div>
-          <h1 class="text-[2.65rem] font-bold leading-[1.06] tracking-tight md:text-6xl lg:text-[4rem]">Websites for mental health practices</h1>
+          <h1 class="text-[2.65rem] font-bold leading-[1.06] tracking-tight md:text-6xl lg:text-[4rem]">Custom website for your mental health practice</h1>
           <p class="mt-6 max-w-xl text-lg leading-8 text-slate-600">Turn website visits into appointment requests. Help patients find clear answers about services, fees, and insurance before they call.</p>
           <p class="mt-4 max-w-xl text-base font-semibold leading-7 text-slate-700">We write copy, design, and launch your site. You review and approve.</p>
           <div class="mt-8 flex flex-col gap-3 sm:items-start">
@@ -85,18 +85,14 @@ const faqs = [
         </div>
         <figure class="self-center lg:col-start-2 lg:row-start-1 lg:row-span-2">
           <div class="aspect-video overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xl">
-            <a id="practice-overview" href="https://video.frontdoor.health/frontdoor-mental-health-720p.mp4" aria-label="Play FrontDoor overview" aria-describedby="overview-caption" class="relative block h-full w-full focus-visible:outline-offset-[-4px]">
-              <img src="../assets/mental-health/overview.webp" width="896" height="504" alt="" fetchpriority="high" class="block h-full w-full opacity-75 grayscale" />
-              <span class="overview-play" aria-hidden="true">▶</span>
+            <a id="practice-overview" href="https://video.frontdoor.health/frontdoor-mental-health-720p.mp4" aria-label="Play FrontDoor overview" class="relative block h-full w-full focus-visible:outline-offset-[-4px]">
+              <img src="../assets/mental-health/overview.webp" width="896" height="504" alt="" fetchpriority="high" class="block h-full w-full" />
+              <span class="absolute inset-0 bg-slate-950/15" aria-hidden="true"></span>
+              <span class="overview-play" aria-hidden="true">▶ Watch overview · 0:58</span>
               <span id="video-retry" hidden role="status" class="absolute inset-x-0 bottom-0 bg-brand-900 px-3 py-2 text-center text-sm text-white">Video couldn’t load. Select to retry.</span>
             </a>
           </div>
-          <figcaption id="overview-caption" class="mt-3 text-center text-sm text-slate-600">FrontDoor overview · 0:58</figcaption>
         </figure>
-        <div class="flex flex-wrap items-center gap-x-6 gap-y-2">
-          <a href="#examples" class="inline-flex min-h-[44px] items-center gap-2 font-semibold text-brand-700 underline decoration-brand-700/30 underline-offset-4 hover:text-brand-900">View Example Websites <span aria-hidden="true">↓</span></a>
-          <a href="#pricing" class="inline-flex min-h-[44px] items-center text-sm text-slate-600 underline underline-offset-4 hover:text-brand-900">View pricing</a>
-        </div>
       </div>
     </section>
 
@@ -105,7 +101,7 @@ const faqs = [
         <div class="max-w-3xl">
           <h2 class="text-3xl font-bold leading-tight tracking-tight md:text-5xl">Explore solo and group practice websites</h2>
           <p class="mt-3 text-sm leading-6 text-slate-600">Built for therapists, counselors, psychologists, psychiatrists, and psychiatric nurse practitioners.</p>
-          <p class="mt-4 text-lg leading-8 text-slate-600">See how two fictional practice websites answer the questions patients often call about: What do you treat? What does it cost? How do I get started?</p>
+          <p class="mt-4 text-lg leading-8 text-slate-600">See how two sample practice websites answer the questions patients often call about: What do you treat? What does it cost? How do I get started?</p>
         </div>
         <div class="mt-6 grid gap-6 md:grid-cols-2 lg:mt-10 lg:gap-8">
           {examples.map((example) => (
@@ -210,16 +206,17 @@ const faqs = [
       transform: translate(-50%, -50%);
       display: grid;
       place-items: center;
-      width: 3rem;
-      height: 3rem;
-      border-radius: 50%;
-      background: white;
-      color: #1e395d;
+      min-height: 3.5rem;
+      padding: 0.875rem 1.5rem;
+      border-radius: 9999px;
+      background: #1e395d;
+      color: white;
+      font-weight: 600;
+      white-space: nowrap;
       box-shadow: 0 2px 10px rgb(0 0 0 / 25%);
     }
     #practice-overview:is(:hover, :focus-visible) .overview-play {
-      background: #1e395d;
-      color: white;
+      background: #142a46;
     }
   </style>
 
