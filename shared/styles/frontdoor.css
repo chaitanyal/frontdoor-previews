@@ -1205,7 +1205,6 @@ html[data-theme='editorial-healthcare'][data-design-variant='reflective'] .home-
 html[data-theme='editorial-healthcare'][data-design-variant='reflective'] .home-trust-item {
   min-height: 3rem;
   border: 0;
-  border-left: 1px solid var(--color-border);
   border-radius: 0;
   padding: 0 1.4rem;
   color: var(--color-text-secondary);
@@ -2032,6 +2031,11 @@ html[data-theme='structured-clinical'] .provider-affiliations-card {
   html[data-theme='editorial-healthcare'][data-design-variant='reflective'] .home-trust-item:nth-child(even) {
     border-left: 1px solid var(--color-border);
     padding-left: 0.75rem;
+  }
+
+  html[data-theme='editorial-healthcare'][data-design-variant='reflective'] .home-trust-item,
+  html[data-theme='editorial-healthcare'][data-design-variant='reflective'] .home-trust-item:nth-child(even) {
+    border: 0;
   }
 
   html[data-theme='structured-clinical'] .home-provider-image {

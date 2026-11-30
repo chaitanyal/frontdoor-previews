@@ -1,0 +1,231 @@
+{
+  "target": "practice-nicolebreck",
+  "pages": [
+    {
+      "route": "/",
+      "outputFile": "index.html",
+      "title": "Nicole Breck, LCSW",
+      "description": "In-person therapy with Nicole Breck, LCSW, for children, teens, families, couples and adults in New York. Private-pay sessions at 96 Fifth Avenue.",
+      "robots": "noindex, nofollow",
+      "canonical": "https://frontdoor.health/previews/nicolebreck/",
+      "openGraphUrls": {
+        "image": "https://frontdoor.health/previews/nicolebreck/images/hero/96-fifth-avenue.webp",
+        "url": "https://frontdoor.health/previews/nicolebreck/"
+      },
+      "twitterUrls": {
+        "image": "https://frontdoor.health/previews/nicolebreck/images/hero/96-fifth-avenue.webp"
+      },
+      "jsonLd": {
+        "count": 3,
+        "topLevelTypes": [
+          "MedicalClinic",
+          "Person",
+          "WebPage"
+        ]
+      },
+      "localAssetUrls": [
+        "./#contact",
+        "./#location",
+        "./#providers",
+        "./accessibility/",
+        "./assets/fonts/inter-latin.woff2",
+        "./assets/fonts/newsreader-latin.woff2",
+        "./assets/styles.css",
+        "./images/hero/96-fifth-avenue.webp",
+        "./images/office/96-fifth-avenue.webp",
+        "./images/providers/nicole-breck.webp",
+        "./privacy/",
+        "./providers/nicole-breck/",
+        "./terms/",
+        "/shared/analytics.js",
+        "/shared/attribution.js"
+      ],
+      "runtimeScripts": [
+        "/shared/attribution.js",
+        "/shared/analytics.js",
+        "https://unpkg.com/lucide@latest"
+      ],
+      "inlineScriptCount": 8,
+      "ctaCounts": {
+        "directions": 1,
+        "email": 1,
+        "phone": 3
+      }
+    },
+    {
+      "route": "/accessibility/",
+      "outputFile": "accessibility/index.html",
+      "title": "Accessibility | Nicole Breck",
+      "description": "Accessibility information for Nicole Breck.",
+      "robots": "noindex, nofollow",
+      "canonical": "https://frontdoor.health/previews/nicolebreck/accessibility/",
+      "openGraphUrls": {
+        "image": null,
+        "url": null
+      },
+      "twitterUrls": {
+        "image": null
+      },
+      "jsonLd": {
+        "count": 0,
+        "topLevelTypes": []
+      },
+      "localAssetUrls": [
+        "../accessibility/",
+        "../assets/fonts/inter-latin.woff2",
+        "../assets/fonts/newsreader-latin.woff2",
+        "../assets/styles.css",
+        "../privacy/",
+        "../terms/",
+        "/shared/analytics.js",
+        "/shared/attribution.js"
+      ],
+      "runtimeScripts": [
+        "/shared/attribution.js",
+        "/shared/analytics.js"
+      ],
+      "inlineScriptCount": 1,
+      "ctaCounts": {}
+    },
+    {
+      "route": "/privacy/",
+      "outputFile": "privacy/index.html",
+      "title": "Privacy | Nicole Breck",
+      "description": "Privacy information for Nicole Breck.",
+      "robots": "noindex, nofollow",
+      "canonical": "https://frontdoor.health/previews/nicolebreck/privacy/",
+      "openGraphUrls": {
+        "image": null,
+        "url": null
+      },
+      "twitterUrls": {
+        "image": null
+      },
+      "jsonLd": {
+        "count": 0,
+        "topLevelTypes": []
+      },
+      "localAssetUrls": [
+        "../accessibility/",
+        "../assets/fonts/inter-latin.woff2",
+        "../assets/fonts/newsreader-latin.woff2",
+        "../assets/styles.css",
+        "../privacy/",
+        "../terms/",
+        "/shared/analytics.js",
+        "/shared/attribution.js"
+      ],
+      "runtimeScripts": [
+        "/shared/attribution.js",
+        "/shared/analytics.js"
+      ],
+      "inlineScriptCount": 1,
+      "ctaCounts": {}
+    },
+    {
+      "route": "/providers/nicole-breck/",
+      "outputFile": "providers/nicole-breck/index.html",
+      "title": "About Nicole Breck, LCSW | Approach & Training",
+      "description": "Learn about Nicole Breck’s psychotherapy approach, child psychiatry experience and postgraduate training. In-person sessions at 96 Fifth Avenue.",
+      "robots": "noindex, nofollow",
+      "canonical": "https://frontdoor.health/previews/nicolebreck/providers/nicole-breck/",
+      "openGraphUrls": {
+        "image": "https://frontdoor.health/previews/nicolebreck/images/providers/nicole-breck.webp",
+        "url": "https://frontdoor.health/previews/nicolebreck/providers/nicole-breck/"
+      },
+      "twitterUrls": {
+        "image": "https://frontdoor.health/previews/nicolebreck/images/providers/nicole-breck.webp"
+      },
+      "jsonLd": {
+        "count": 3,
+        "topLevelTypes": [
+          "BreadcrumbList",
+          "Person",
+          "WebPage"
+        ]
+      },
+      "localAssetUrls": [
+        "../../",
+        "../../#conditions",
+        "../../#contact",
+        "../../#location",
+        "../../#providers",
+        "../../accessibility/",
+        "../../assets/fonts/inter-latin.woff2",
+        "../../assets/fonts/newsreader-latin.woff2",
+        "../../assets/styles.css",
+        "../../images/providers/nicole-breck.webp",
+        "../../privacy/",
+        "../../terms/",
+        "/shared/analytics.js",
+        "/shared/attribution.js"
+      ],
+      "runtimeScripts": [
+        "/shared/attribution.js",
+        "/shared/analytics.js",
+        "https://unpkg.com/lucide@latest"
+      ],
+      "inlineScriptCount": 7,
+      "ctaCounts": {
+        "email": 1,
+        "phone": 4
+      }
+    },
+    {
+      "route": "/terms/",
+      "outputFile": "terms/index.html",
+      "title": "Terms of Use | Nicole Breck",
+      "description": "Terms of Use information for Nicole Breck.",
+      "robots": "noindex, nofollow",
+      "canonical": "https://frontdoor.health/previews/nicolebreck/terms/",
+      "openGraphUrls": {
+        "image": null,
+        "url": null
+      },
+      "twitterUrls": {
+        "image": null
+      },
+      "jsonLd": {
+        "count": 0,
+        "topLevelTypes": []
+      },
+      "localAssetUrls": [
+        "../accessibility/",
+        "../assets/fonts/inter-latin.woff2",
+        "../assets/fonts/newsreader-latin.woff2",
+        "../assets/styles.css",
+        "../privacy/",
+        "../terms/",
+        "/shared/analytics.js",
+        "/shared/attribution.js"
+      ],
+      "runtimeScripts": [
+        "/shared/attribution.js",
+        "/shared/analytics.js"
+      ],
+      "inlineScriptCount": 1,
+      "ctaCounts": {}
+    }
+  ],
+  "outputFiles": [
+    "_headers",
+    "accessibility/index.html",
+    "assets/fonts/inter-latin.woff2",
+    "assets/fonts/newsreader-latin.woff2",
+    "assets/styles.css",
+    "images/hero/96-fifth-avenue.webp",
+    "images/office/96-fifth-avenue.webp",
+    "images/providers/nicole-breck.webp",
+    "index.html",
+    "privacy/index.html",
+    "providers/nicole-breck/index.html",
+    "robots.txt",
+    "shared/analytics.js",
+    "shared/attribution.js",
+    "shared/google-ads.js",
+    "terms/index.html"
+  ],
+  "headers": "/*\n  X-Robots-Tag: noindex, nofollow",
+  "robots": "User-agent: *\nAllow: /\n\nSitemap: https://frontdoor.health/sitemap.xml",
+  "sitemapLocations": []
+}

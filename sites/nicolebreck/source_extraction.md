@@ -1,0 +1,81 @@
+# Source Extraction — Nicole Breck
+
+Observed: 2026-11-30. Full synthesis from user-supplied materials; no live research.
+
+## Source Inventory
+
+All originals remain in [the supplied assessment folder](../../assessments/nicolebreck/).
+
+- **S1:** `nicole_breck_interview.txt`, user-supplied interview notes, undated. Primary authority for requested positioning, payment, contact, hours, approach, education and intake.
+- **S2:** `Nicole A Breck, Clinical Social Work_Therapist, New York, NY.md`, Psychology Today clipping created 2026-11-28. Source URL: https://www.psychologytoday.com/us/therapists/nicole-a-breck-new-york-ny/62479 . Supports LCSW, therapy audiences and background. Older operational claims conflict with S1.
+- **S3:** `NPI_Profile.png`, visually inspected third-party registry screenshot. Nicole Anne Breck, LCSW; NPI 1821160714. Record says last updated July 8, 2007, synced November 22, 2026. Historical contact and Medicare information do not override S1.
+- **S4:** `Portrait_Photo.jpeg`, supplied Nicole portrait, visually inspected. 120 × 150 pixels; matches subject in S2. Too small for a crisp large portrait.
+- **S6:** `../../assessments/nicolebreck/sources/96-fifth-avenue-people-removed.png`, AI-edited version of S5, approved for website replacement by the user on 2026-11-30. Removes the three people; generated reconstruction is not independent evidence of building details. Original retained as S5.
+- **S5:** `Office_Entrace.png`, supplied building exterior image, visually inspected. 1330 × 746 pixels; entrance marked 96 Fifth. Google Maps attribution visible. User associates it with the office; usage rights remain unconfirmed.
+
+- **S7:** User instruction on 2026-11-30 to add “New Patients Welcome” with a calendar icon. Authoritative correction confirming availability for this preview.
+
+- **S8:** User instruction on 2026-11-30 confirms Saturday–Sunday closed, using Maya Bennett’s display layout as the reference.
+
+## Field Evidence Ledger
+
+| Field | Proposed value | Status | Source | Observed | Notes |
+|---|---|---|---|---|---|
+| Identity | Nicole Breck, LCSW; clinical social worker | corroborated | S1, S2, S3 | 2026-11-30 | Use short interview name; no physician classification |
+| Contact | (917) 791-4094; nicolebreck@gmail.com | confirmed | S1; phone matches S2 | 2026-11-30 | Public practice contact supplied |
+| Address | 96 Fifth Avenue, #1K, New York, NY 10011 | confirmed | S1, S2 | 2026-11-30 | Ignore old S3 address and S2 secondary ZIP-only listing |
+| Hours | Monday–Friday, 11 AM–8 PM | confirmed | S1 | 2026-11-30 | S8 confirms Saturday–Sunday closed |
+| Payment | Private pay; $200/session, approximately one hour; superbills available | confirmed | S1 | 2026-11-30 | Explicit requested transition overrides S2; no carrier listings |
+| Couples fee | Same general session fee used, separate rate omitted | conflicting | S1 vs S2 ($250 couples) | 2026-11-30 | S1 says $200/session; confirm type-specific fees before launch |
+| Care setting | In-person at the office | confirmed | S1 | 2026-11-30 | Omit S2 online availability per interview preference; do not claim unavailable |
+| New-patient status | New Patients Welcome | confirmed | S7 | 2026-11-30 | Explicit user update; practice and solo-provider availability set true |
+| Intake | Phone or email; Nicole follows up to arrange an intake session | confirmed | S1 | 2026-11-30 | No instant booking, free consultation or response-time promise |
+| Scheduling and portal URLs | None configured | confirmed | S1 | 2026-11-30 | No EHR or scheduling system |
+| Credentials | LCSW | corroborated | S2, S3 | 2026-11-30 | License number and current status not independently checked |
+| Education | Connecticut College BA (1990); NYU MSW (1995) | confirmed | S1 | 2026-11-30 | S2 says NYU 1994; prefer interview, omit years in display |
+| Further training | Contemporary Freudian Society; White Institute; Center for Mediation and Training | confirmed | S1 | 2026-11-30 | Record certificates under education, not board certification |
+| Clinical background | Inpatient child psychiatry unit experience | confirmed | S1 | 2026-11-30 | Employer, dates, duration unknown; no current affiliation inferred |
+| Audiences | Children K–12, families, adults, couples | confirmed | S1, S2 | 2026-11-30 | Primary positioning: children and families |
+| Focuses | Eating disorders, addiction/recovery, relationships, money conflicts, divorce/family transitions, high-pressure careers | confirmed | S1 | 2026-11-30 | Concise subset, not full directory keyword list |
+| Practice-wide service area | Omitted | unknown | S1, S2 | 2026-11-30 | School referral aspirations do not establish affiliation or coverage |
+| Patient forms/resources | None configured | unknown | S1 | 2026-11-30 | Do not invent forms or policies |
+| Portrait | Nicole portrait | corroborated | S4, S2 | 2026-11-30 | Resolution limitation recorded |
+| Hero and office asset | Supplied exterior of 96 Fifth Avenue | confirmed | S1, S5 | 2026-11-30 | User-approved AI edit of supplied location photo; people removed; attribution retained in asset |
+
+## Practice Facts
+
+Solo psychotherapy practice. Use editorial-healthcare with reflective designVariant as an editorial selection. No inferred medical-specialty enum, language, guarantee or service area. The new-patient trust item reflects the explicit S7 user update. Keep internal patient counts, financial transition projections and referral strategy out of published copy.
+
+## Providers
+
+Nicole Breck is the sole provider. LCSW appears separately from her name. Her approach focuses on identifying self-defeating patterns, stepping back for perspective, and distinguishing what is within her control. Translate “holding the frame” into clear approach language without inventing a treatment process. Include inpatient child psychiatry experience without naming an institution. Education dates remain here, not in display. Certificates: Psychoanalytic Psychotherapy (Contemporary Freudian Society); Eating Disorders, Addictive and Compulsive Behaviors (The White Institute); Divorce Mediation training (Center for Mediation and Training). Do not market mediation as a separate service from training alone.
+
+## Services and Conditions
+
+Offer in-person individual, couples and family therapy, with child/adolescent emphasis. S1 supports the primary focus list. Do not import infertility, anger management, autism, OCD, trauma or every other S2 directory term into the focus list. No condition pages or invented routes. Substantive future concern pages require separate source-supported drafting.
+
+## Insurance and Payment
+
+S1 explicitly requests private-pay-only website messaging and no insurance listings. Disable insurance section. Use supported cash_only configuration for the Private Pay presentation; this means self-pay, not a claim about cash as a payment instrument. Display $200 per session, approximately one hour. State that superbills are available on request; avoid reimbursement promises and default carrier language. Omit S2 payment methods, sliding scale and separate couples fee pending confirmation.
+
+## Location, Hours, and Contact
+
+Publish S1 address, phone, email and weekday hours. Provide an address-based Google Maps directions link (constructed from the confirmed address). Saturday–Sunday closed, confirmed by S8. No telehealth claims, despite older profile wording. No PS40 affiliation or endorsement.
+
+## Links, Portals, Forms, and Resources
+
+No booking or portal destination exists in the sources. Provider CTA labels say “Contact Nicole” and lead to the contact section; concern labels use “Areas of Focus” rather than classifying every concern as a diagnosis. Configure preview external-action protection defensively, with phone/email intake only. Preserve the Psychology Today source URL as provider sameAs. Do not invent a privacy policy specific to the practice or clinical forms.
+
+## Images and Asset Candidates
+
+Use S6, the user-approved AI-edited version of S5 with people removed, as the hero and office exterior. Convert to WebP; retain attribution in the asset and both the original and edited PNG outside the published folder. The edit reconstructs parts of the scene and is not documentary evidence of architectural details. Use S4 as provider portrait without upscaling the stored file. No placeholder assets. Rights for S5 and higher-resolution portrait remain internal follow-up items.
+
+## Content and SEO Migration
+
+S1 says this is the first website. No existing blog or site archive appears in supplied materials. No blog migration scope established. Homepage targets child/family therapy in New York; provider page describes Nicole's background and approach rather than duplicating the local-search title.
+
+## Conflicts or Uncertainty
+
+S1 overrides S2 insurance participation, online-session positioning, education year and old fee details for this requested preview. S3's 2007 address/phone and Medicare badge are historical, not current practice instructions. Do not publish the directory's “over 12 years” statement as a current tenure calculation.
+
+See [internal fact-check checklist](../../assessments/nicolebreck/fact-check-checklist.md). Public copy must not describe source uncertainty or research attribution.

@@ -1,0 +1,268 @@
+{
+  "theme": "editorial-healthcare",
+  "seo": {
+    "title": "Nicole Breck, LCSW",
+    "description": "In-person therapy with Nicole Breck, LCSW, for children, teens, families, couples and adults in New York. Private-pay sessions at 96 Fifth Avenue.",
+    "siteUrl": "https://frontdoor.health/previews/nicolebreck/",
+    "allowIndexing": false,
+    "ogImage": "./images/hero/96-fifth-avenue.webp",
+    "ogImageAlt": "Exterior of 96 Fifth Avenue, where Nicole Breck practices",
+    "locale": "en_US"
+  },
+  "practice": {
+    "slug": "nicolebreck",
+    "name": "Nicole Breck",
+    "tagline": "Psychotherapy for children, families and adults",
+    "locationLabel": "96 Fifth Avenue · New York, NY",
+    "phone": "(917) 791-4094",
+    "phoneHref": "tel:+19177914094",
+    "email": "nicolebreck@gmail.com",
+    "addressLines": [
+      "96 Fifth Avenue, #1K",
+      "New York, NY 10011"
+    ],
+    "address": {
+      "streetAddress": "96 Fifth Avenue, #1K",
+      "addressLocality": "New York",
+      "addressRegion": "NY",
+      "postalCode": "10011",
+      "addressCountry": "US"
+    },
+    "socialLinks": [],
+    "disableExternalActionLinksInPreview": true,
+    "emergencyNotice": "For medical emergencies, call 911 or go to the nearest emergency room.",
+    "acceptsNewPatients": true
+  },
+  "hero": {
+    "image": "./images/hero/96-fifth-avenue.webp",
+    "imageAlt": "Tree-lined exterior and entrance of 96 Fifth Avenue",
+    "title": "Therapy for children and families.",
+    "copy": "Nicole Breck, LCSW, offers in-person psychotherapy for children, teens and families, as well as adults and couples. Explore relationship difficulties, eating concerns and life transitions at her Fifth Avenue office, with weekday sessions into the evening.",
+    "primaryCta": "Contact Nicole",
+    "secondaryCta": "About Nicole"
+  },
+  "providerProfileSections": {
+    "expectations": false
+  },
+  "treatments": [],
+  "trustItems": [
+    {
+      "icon": "MapPin",
+      "text": "In-person on Fifth Avenue"
+    },
+    {
+      "icon": "WalletCards",
+      "text": "Private-pay sessions"
+    },
+    {
+      "icon": "CalendarCheck",
+      "text": "New Patients Welcome"
+    }
+  ],
+  "providers": [
+    {
+      "slug": "nicole-breck",
+      "name": "Nicole Breck",
+      "credentials": "LCSW",
+      "specialty": "Clinical Social Worker",
+      "image": "./images/providers/nicole-breck.webp",
+      "imageAlt": "Nicole Breck, licensed clinical social worker",
+      "seo": {
+        "title": "About Nicole Breck, LCSW | Approach & Training",
+        "description": "Learn about Nicole Breck’s psychotherapy approach, child psychiatry experience and postgraduate training. In-person sessions at 96 Fifth Avenue."
+      },
+      "tagline": "Psychotherapy for children, teens, families, couples and adults.",
+      "specialties": [
+        "Children & Adolescents",
+        "Family Transitions",
+        "Relationships",
+        "Eating Disorders"
+      ],
+      "aboutHeading": "Making room for a different perspective",
+      "bioParagraphs": [
+        "When a familiar pattern keeps getting in the way, it can be hard to see another possibility. I work with clients to recognize self-defeating patterns, step back from immediate difficulties, and explore what they can change—and what is outside their control.",
+        "My background includes work on an inpatient child psychiatry unit and postgraduate training in psychoanalytic psychotherapy, eating disorders, addictive and compulsive behaviors, and divorce mediation. My practice focuses on children and families, while also supporting adults and couples through relationship difficulties, recovery, and demanding work and life transitions.",
+        "Therapy is a place to develop perspective and consider different ways of responding. I encourage a break from weekly sessions when appropriate, with room to use what you have learned in everyday life."
+      ],
+      "heroTrustItems": [
+        "In-person sessions",
+        "Fifth Avenue office"
+      ],
+      "services": [
+        "Individual Psychotherapy",
+        "Child & Adolescent Therapy",
+        "Couples Therapy",
+        "Family Therapy"
+      ],
+      "conditions": [
+        "Eating Disorders",
+        "Addiction & Recovery",
+        "Relationship Difficulties",
+        "Financial Stress & Money Conflicts",
+        "Divorce & Family Transitions",
+        "Career Stress"
+      ],
+      "education": {
+        "certifications": [
+          "Certificate in Psychoanalytic Psychotherapy\nContemporary Freudian Society",
+          "Certificate in Eating Disorders, Addictive and Compulsive Behaviors\nThe White Institute",
+          "Divorce Mediation\nCenter for Mediation and Training"
+        ],
+        "graduate": "Master of Social Work (MSW)\nNew York University",
+        "undergraduate": "Connecticut College"
+      },
+      "sameAs": [
+        "https://www.psychologytoday.com/us/therapists/nicole-a-breck-new-york-ny/62479"
+      ],
+      "acceptsNewPatients": true
+    }
+  ],
+  "conditionsIntro": "Eating concerns, recovery, relationship difficulties and life transitions are among the concerns Nicole works with.",
+  "conditions": [
+    "Eating Disorders",
+    "Addiction & Recovery",
+    "Relationship Difficulties",
+    "Financial Stress & Money Conflicts",
+    "Divorce & Family Transitions",
+    "Career Stress"
+  ],
+  "insurance": {
+    "enabled": false
+  },
+  "faqs": [
+    {
+      "question": "What happens before the first session?",
+      "answer": "Reach out by phone or email. Nicole will follow up to schedule an intake session to learn more about you or your child and what brings you to therapy."
+    },
+    {
+      "question": "Where do sessions take place?",
+      "answer": "Sessions take place in person at 96 Fifth Avenue, #1K, New York, NY 10011."
+    },
+    {
+      "question": "Are appointments available after school or work?",
+      "answer": "Office hours are Monday through Friday, 11 AM to 8 PM. Contact Nicole to discuss a time that fits your schedule."
+    },
+    {
+      "question": "How much does a session cost?",
+      "answer": "Private-pay sessions cost $200 and last approximately one hour. Superbills are available on request."
+    }
+  ],
+  "location": {
+    "title": "Visit the Fifth Avenue office.",
+    "officeImage": "./images/office/96-fifth-avenue.webp",
+    "officeImageAlt": "Entrance of 96 Fifth Avenue in New York",
+    "directionsHref": "https://www.google.com/maps/search/?api=1&query=96+Fifth+Avenue+New+York+NY+10011",
+    "timeZone": "America/New_York",
+    "hours": [
+      [
+        "Monday",
+        "11 AM–8 PM"
+      ],
+      [
+        "Tuesday",
+        "11 AM–8 PM"
+      ],
+      [
+        "Wednesday",
+        "11 AM–8 PM"
+      ],
+      [
+        "Thursday",
+        "11 AM–8 PM"
+      ],
+      [
+        "Friday",
+        "11 AM–8 PM"
+      ],
+      [
+        "Saturday–Sunday",
+        "Closed"
+      ]
+    ],
+    "weeklyHours": {
+      "Monday": {
+        "open": "11:00",
+        "close": "20:00"
+      },
+      "Tuesday": {
+        "open": "11:00",
+        "close": "20:00"
+      },
+      "Wednesday": {
+        "open": "11:00",
+        "close": "20:00"
+      },
+      "Thursday": {
+        "open": "11:00",
+        "close": "20:00"
+      },
+      "Friday": {
+        "open": "11:00",
+        "close": "20:00"
+      },
+      "Saturday": {
+        "closed": true
+      },
+      "Sunday": {
+        "closed": true
+      }
+    }
+  },
+  "designVariant": "reflective",
+  "home": {
+    "navProvidersLabel": "About Nicole",
+    "providerEyebrow": "Your therapist",
+    "providerTitle": "A broader perspective on familiar patterns.",
+    "providerCopy": "Nicole’s approach centers on recognizing self-defeating patterns, stepping back to see the bigger picture, and understanding what is within your control.",
+    "conditionsEyebrow": "Areas of focus",
+    "conditionsTitle": "What brings you to therapy?",
+    "navConditionsLabel": "Focus areas"
+  },
+  "careOptions": {
+    "heading": "Support for different stages of life.",
+    "summary": "In-person psychotherapy for children and teens, families, couples and adults.",
+    "items": [
+      {
+        "heading": "Children & teens",
+        "summary": "Therapy for school-age children and adolescents, from elementary through high school."
+      },
+      {
+        "heading": "Families & couples",
+        "summary": "Support for relationship difficulties, money conflicts, complex divorce and changing family relationships."
+      },
+      {
+        "heading": "Adults",
+        "summary": "Individual therapy for eating concerns, addiction and recovery, and the pressures of demanding careers."
+      }
+    ]
+  },
+  "financialPolicy": {
+    "paymentModel": "cash_only",
+    "pricingDisplay": "listed",
+    "summary": "Sessions are private pay and last approximately one hour.",
+    "fees": [
+      {
+        "label": "Therapy session",
+        "amount": "$200",
+        "duration": "Approximately one hour"
+      }
+    ],
+    "superbillAvailable": true,
+    "contactForRatesMessage": "Superbills are available on request."
+  },
+  "appointmentSection": {
+    "heading": "Start by getting in touch.",
+    "summary": "Call or email Nicole. She will follow up to arrange an intake session and learn more about you or your child."
+  },
+  "footer": {
+    "frontdoorCredit": true
+  },
+  "providerProfileLabels": {
+    "bookAppointment": "Contact Nicole",
+    "requestAppointment": "Contact Nicole",
+    "providers": "About Nicole",
+    "conditions": "Focus areas",
+    "conditionsTreated": "Areas of Focus",
+    "treatmentServices": "Therapy Services"
+  }
+}
