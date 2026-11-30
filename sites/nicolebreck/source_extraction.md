@@ -17,6 +17,8 @@ All originals remain in [the supplied assessment folder](../../assessments/nicol
 
 - **S8:** User instruction on 2026-11-30 confirms Saturday–Sunday closed, using Maya Bennett’s display layout as the reference.
 
+- **S9:** User correction on 2026-11-30: use “The William Alanson White Institute” as plain text, with no website link. Official institute identity corroborated at https://wawhite.org/; this does not independently verify Nicole’s training.
+
 ## Field Evidence Ledger
 
 | Field | Proposed value | Status | Source | Observed | Notes |
@@ -48,7 +50,7 @@ Solo psychotherapy practice. Use editorial-healthcare with reflective designVari
 
 ## Providers
 
-Nicole Breck is the sole provider. LCSW appears separately from her name. Her approach focuses on identifying self-defeating patterns, stepping back for perspective, and distinguishing what is within her control. Translate “holding the frame” into clear approach language without inventing a treatment process. Include inpatient child psychiatry experience without naming an institution. Education dates remain here, not in display. Certificates: Psychoanalytic Psychotherapy (Contemporary Freudian Society); Eating Disorders, Addictive and Compulsive Behaviors (The White Institute); Divorce Mediation training (Center for Mediation and Training). Do not market mediation as a separate service from training alone.
+Nicole Breck is the sole provider. LCSW appears separately from her name. Her approach focuses on identifying self-defeating patterns, stepping back for perspective, and distinguishing what is within her control. Translate “holding the frame” into clear approach language without inventing a treatment process. Include inpatient child psychiatry experience without naming an institution. Education dates remain here, not in display. Certificates: Psychoanalytic Psychotherapy (Contemporary Freudian Society); Eating Disorders, Addictive and Compulsive Behaviors (The William Alanson White Institute); Divorce Mediation training (Center for Mediation and Training). Do not market mediation as a separate service from training alone.
 
 ## Services and Conditions
 

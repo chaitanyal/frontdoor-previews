@@ -85,8 +85,8 @@
         "Therapy is a place to develop perspective and consider different ways of responding. I encourage a break from weekly sessions when appropriate, with room to use what you have learned in everyday life."
       ],
       "heroTrustItems": [
-        "In-person sessions",
-        "Fifth Avenue office"
+        "Psychoanalytic Training",
+        "Child Mental Health Experience"
       ],
       "services": [
         "Individual Psychotherapy",
@@ -105,7 +105,7 @@
       "education": {
         "certifications": [
           "Certificate in Psychoanalytic Psychotherapy\nContemporary Freudian Society",
-          "Certificate in Eating Disorders, Addictive and Compulsive Behaviors\nThe White Institute",
+          "Certificate in Eating Disorders, Addictive and Compulsive Behaviors\nThe William Alanson White Institute",
           "Divorce Mediation\nCenter for Mediation and Training"
         ],
         "graduate": "Master of Social Work (MSW)\nNew York University",
@@ -213,14 +213,14 @@
     "navProvidersLabel": "About Nicole",
     "providerEyebrow": "Your therapist",
     "providerTitle": "A broader perspective on familiar patterns.",
-    "providerCopy": "Nicole’s approach centers on recognizing self-defeating patterns, stepping back to see the bigger picture, and understanding what is within your control.",
+    "providerCopy": "Nicole helps clients recognize patterns that keep them stuck, see difficulties from a broader perspective, and explore what they can change.",
     "conditionsEyebrow": "Areas of focus",
     "conditionsTitle": "What brings you to therapy?",
     "navConditionsLabel": "Focus areas"
   },
   "careOptions": {
     "heading": "Support for different stages of life.",
-    "summary": "In-person psychotherapy for children and teens, families, couples and adults.",
+    "summary": "Individual, couples and family therapy.",
     "items": [
       {
         "heading": "Children & teens",
