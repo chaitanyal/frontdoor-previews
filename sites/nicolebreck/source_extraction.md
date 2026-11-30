@@ -19,6 +19,14 @@ All originals remain in [the supplied assessment folder](../../assessments/nicol
 
 - **S9:** User correction on 2026-11-30: use “The William Alanson White Institute” as plain text, with no website link. Official institute identity corroborated at https://wawhite.org/; this does not independently verify Nicole’s training.
 
+- **S10:** User confirmation on 2026-11-30: superbills available upon request; Amex, Visa, Mastercard, checks and cash accepted.
+
+- **S11:** User-approved payment copy on 2026-11-30: “I do not accept insurance directly. However, I’m happy to provide a superbill that you can submit to your insurance provider for possible out-of-network reimbursement. Please check with your plan to see what may be covered.” This supersedes the earlier preference to omit insurance discussion; no carrier participation or reimbursement guarantee is asserted.
+
+- **S12:** User correction on 2026-11-30: remove checks from accepted payment methods. Published methods are Amex, Visa, Mastercard and cash.
+
+- **S13:** User-approved replacement on 2026-11-30: “I do not accept insurance directly. I provide monthly superbills that you can submit to your insurance provider for potential out-of-network reimbursement—check with your plan to confirm your coverage.” Monthly superbills are now explicitly confirmed and supersede the earlier upon-request wording.
+
 ## Field Evidence Ledger
 
 | Field | Proposed value | Status | Source | Observed | Notes |
@@ -29,6 +37,7 @@ All originals remain in [the supplied assessment folder](../../assessments/nicol
 | Hours | Monday–Friday, 11 AM–8 PM | confirmed | S1 | 2026-11-30 | S8 confirms Saturday–Sunday closed |
 | Payment | Private pay; $200/session, approximately one hour; superbills available | confirmed | S1 | 2026-11-30 | Explicit requested transition overrides S2; no carrier listings |
 | Couples fee | Same general session fee used, separate rate omitted | conflicting | S1 vs S2 ($250 couples) | 2026-11-30 | S1 says $200/session; confirm type-specific fees before launch |
+| Payment methods | Amex, Visa, Mastercard, cash | confirmed | S10, S12 | 2026-11-30 | Explicit user confirmation |
 | Care setting | In-person at the office | confirmed | S1 | 2026-11-30 | Omit S2 online availability per interview preference; do not claim unavailable |
 | New-patient status | New Patients Welcome | confirmed | S7 | 2026-11-30 | Explicit user update; practice and solo-provider availability set true |
 | Intake | Phone or email; Nicole follows up to arrange an intake session | confirmed | S1 | 2026-11-30 | No instant booking, free consultation or response-time promise |
@@ -58,7 +67,7 @@ Offer in-person individual, couples and family therapy, with child/adolescent em
 
 ## Insurance and Payment
 
-S1 explicitly requests private-pay-only website messaging and no insurance listings. Disable insurance section. Use supported cash_only configuration for the Private Pay presentation; this means self-pay, not a claim about cash as a payment instrument. Display $200 per session, approximately one hour. State that superbills are available on request; avoid reimbursement promises and default carrier language. Omit S2 payment methods, sliding scale and separate couples fee pending confirmation.
+S1 explicitly requests private-pay-only website messaging and no insurance listings. Disable insurance section. Use supported cash_only configuration for the Private Pay presentation; this means self-pay, not a claim about cash as a payment instrument. Display $200 per session, approximately one hour. Use the S13 user-approved paragraph explaining no direct insurance acceptance, monthly superbills and potential out-of-network reimbursement. Preserve the instruction to check plan coverage; do not promise reimbursement or add carrier lists. Publish Amex, Visa, Mastercard and cash from S10 as corrected by S12; omit checks. Omit S2 sliding scale and separate couples fee pending confirmation.
 
 ## Location, Hours, and Contact
 

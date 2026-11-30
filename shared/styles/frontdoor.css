@@ -2346,6 +2346,19 @@ html[data-theme='editorial-healthcare'][data-design-variant='reflective'] .home-
   margin-top: 1rem;
   line-height: 1.75;
 }
+html[data-theme='editorial-healthcare'] .home-single-fee-amount {
+  font-family: var(--font-heading), Georgia, serif;
+  font-size: 1.75rem;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+html[data-theme='editorial-healthcare'] .home-single-fee-payment {
+  border-color: var(--color-border);
+}
+html[data-theme='editorial-healthcare'] .home-single-fee h4 {
+  font-family: var(--font-heading), Georgia, serif;
+}
 html[data-theme='editorial-healthcare'][data-design-variant='reflective'] .home-appointment h2 {
   max-width: 18ch;
   font-size: clamp(2.7rem, 4vw, 4rem);

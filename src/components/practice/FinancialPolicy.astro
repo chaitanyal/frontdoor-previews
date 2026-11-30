@@ -4,6 +4,7 @@
  * practice-view.mjs selects the insurance/policy presentation and normalizes fees;
  * keep payment facts in practice.json and reusable visual rules in shared theme CSS.
  * Listed fees may include a short description of the session below the duration.
+ * A single listed fee separates session details from insurance and payment information.
  * Insurance contact controls remain visible but disabled for fictional demos.
  */
 import {
@@ -42,6 +43,7 @@ const summary = policy?.summary || {
 }[policy?.paymentModel] ||
   'Please contact the office to confirm insurance and payment options.';
 const fees = normalizedFees(policy);
+const singleFee = ['listed', 'published'].includes(policy?.pricingDisplay) && fees.length === 1;
 const note = policy?.contactForRatesMessage
   ? policyParagraphs(policy.contactForRatesMessage)
   : policy?.superbillAvailable
@@ -101,10 +103,40 @@ const note = policy?.contactForRatesMessage
     >
       <div class="home-financial-inner section-shell soft-card p-8 md:p-12">
         <div class="max-w-3xl">
-          <h2 class="section-title">{title}</h2>
-          <p data-section-summary class="mt-6 text-lg leading-8 text-slate-600">{summary}</p>
+          <h2 class="section-title">{singleFee ? 'Fees & Payment' : title}</h2>
+          {!singleFee && <p data-section-summary class="mt-6 text-lg leading-8 text-slate-600">{summary}</p>}
         </div>
-        {['listed', 'published'].includes(policy?.pricingDisplay) &&
+        {singleFee ? (
+          <div class="home-single-fee mt-7 grid grid-cols-1 gap-6 md:grid-cols-2 md:gap-10">
+            <div>
+              <h3 class="text-base font-medium text-slate-950">{fees[0].label}</h3>
+              <p class="mt-3 flex flex-wrap items-baseline gap-x-2 text-sm text-slate-600">
+                <span class="home-single-fee-amount text-2xl text-brand-primary">{fees[0].amount}</span>
+                <span aria-hidden="true">·</span>
+                <span data-section-summary>{summary}</span>
+              </p>
+              {fees[0].duration && <p class="mt-2 text-sm leading-6 text-slate-500">{fees[0].duration}</p>}
+              {fees[0].description && <p class="mt-3 text-sm leading-6 text-slate-600">{fees[0].description}</p>}
+            </div>
+            <div class="home-single-fee-payment border-t border-slate-200 pt-6 md:border-l md:border-t-0 md:pl-10 md:pt-0">
+              <h3 class="text-base font-medium text-slate-950">Payment &amp; insurance</h3>
+              {note.length > 0 && <p class="mt-3 text-base leading-7 text-slate-600">{note.join(' ')}</p>}
+              {policy?.paymentMethods?.length > 0 && (
+                <div class="mt-6 border-t border-slate-200 pt-5">
+                  <h4 class="text-sm font-medium text-slate-950">Accepted payment methods</h4>
+                  <ul class="mt-3 flex flex-wrap gap-2">
+                    {policy.paymentMethods.map((method) => (
+                      <li class="badge-brand gap-2 bg-sage-100 px-3 py-2 text-sm">
+                        <Icon name={paymentMethodIcon(method)} class="h-4 w-4" />
+                        {paymentMethodLabel(method)}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+            </div>
+          </div>
+        ) : ['listed', 'published'].includes(policy?.pricingDisplay) &&
           fees.length > 0 && (
             <div class="home-fee-list mt-6 grid gap-4">
               {fees.map((fee) => (
@@ -138,7 +170,7 @@ const note = policy?.contactForRatesMessage
             </p>
           </div>
         )}
-        {policy?.paymentMethods?.length > 0 && (
+        {!singleFee && policy?.paymentMethods?.length > 0 && (
           <div class="home-payment-methods mt-8 border-t border-slate-200 pt-6">
             <p class="text-sm font-medium leading-6 text-slate-500">
               Payment Methods
@@ -156,7 +188,7 @@ const note = policy?.contactForRatesMessage
             </div>
           </div>
         )}
-        {note.length > 0 && (
+        {!singleFee && note.length > 0 && (
           <div class="mt-6 max-w-2xl space-y-3 text-sm leading-6 text-slate-500">
             {note.map((paragraph) => <p>{paragraph}</p>)}
           </div>
