@@ -35,6 +35,12 @@
   },
   "hero": {
     "image": "./images/hero/96-fifth-avenue.webp",
+    "imageVariants": [
+      { "image": "./images/hero/96-fifth-avenue-480.webp", "width": 480 },
+      { "image": "./images/hero/96-fifth-avenue-800.webp", "width": 800 },
+      { "image": "./images/hero/96-fifth-avenue-1200.webp", "width": 1200 },
+      { "image": "./images/hero/96-fifth-avenue.webp", "width": 1675 }
+    ],
     "imageAlt": "Tree-lined exterior and entrance of 96 Fifth Avenue",
     "title": "Therapy for children and families.",
     "copy": "Nicole Breck, LCSW, offers in-person psychotherapy for children, teens, families, adults and couples. Her work includes children’s emotional and behavioral concerns, relationships and life transitions. Sessions take place at her Fifth Avenue office, with weekday appointments into the evening.",

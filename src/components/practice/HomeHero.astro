@@ -2,6 +2,7 @@
 /**
  * Practice homepage hero from config.practice, config.hero, and config.trustItems.
  * Resolves display copy through homeContent(); theme composition lives in shared CSS.
+ * Optional imageVariants let browsers select a smaller hero without changing its crop.
  */
 import { imageDimensions } from '../../lib/image-dimensions.mjs';
 import { homeContent } from '../../lib/practice-view.mjs';
@@ -16,6 +17,7 @@ const { config } = Astro.props;
 const { practice, hero, trustItems = [] } = config;
 const content = homeContent(config);
 const heroDimensions = await imageDimensions(`sites/${config.practice.slug}/${hero.image}`);
+const heroSrcset = hero.imageVariants?.map(({ image, width }) => `${image} ${width}w`).join(', ');
 ---
 
 <section
@@ -25,6 +27,8 @@ const heroDimensions = await imageDimensions(`sites/${config.practice.slug}/${he
     {...heroDimensions}
     fetchpriority="high"
     src={hero.image}
+    srcset={heroSrcset}
+    sizes={heroSrcset ? '100vw' : undefined}
     alt={content.heroImageAlt}
     class="image-treatment absolute inset-0 -z-20 h-full w-full object-cover object-[62%_center]"
   />

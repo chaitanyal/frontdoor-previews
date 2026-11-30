@@ -50,6 +50,9 @@ Paths in the table are relative to `src/` unless they start with `sites/`, `shar
 ## Inputs and browser behavior
 
 Practice components commonly receive a validated `config` from `practice.json`.
+Optional `hero.imageVariants` entries (`image`, `width`) supply compressed, matching-crop
+assets for native responsive image selection. Viewport-width sizing preserves detail
+when object-cover enlarges and crops an image, including split desktop layouts.
 Optional `fictionalDemo: true` identifies illustrative outreach concepts. These must
 be noindex; the shared layout adds a disclosure on every page and omits clinical
 entity schemas. Appointment sections show patient-facing consultation copy with a disabled action; location sections display illustrative contact details with disabled phone/directions

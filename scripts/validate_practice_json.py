@@ -489,6 +489,17 @@ def validate_practice_config(config: dict[str, Any], source: Path) -> None:
     for key in ["image", "imageAlt", "title", "copy", "primaryCta", "secondaryCta"]:
         require_string_key(hero, key, "hero")
     validate_asset_path(hero["image"], "hero.image")
+    if "imageVariants" in hero:
+        variants = require_list(hero["imageVariants"], "hero.imageVariants")
+        widths = set()
+        for index, item in enumerate(variants):
+            item_path = f"hero.imageVariants[{index}]"
+            variant = require_mapping(item, item_path)
+            validate_asset_path(require_key(variant, "image", item_path), f"{item_path}.image")
+            width = variant.get("width")
+            if type(width) is not int or width <= 0 or width in widths:
+                fail(f"{item_path}.width must be a unique positive integer")
+            widths.add(width)
 
     if "appointmentSection" in config:
         appointment_section = require_mapping(config["appointmentSection"], "appointmentSection")
