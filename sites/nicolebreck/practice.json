@@ -37,7 +37,7 @@
     "image": "./images/hero/96-fifth-avenue.webp",
     "imageAlt": "Tree-lined exterior and entrance of 96 Fifth Avenue",
     "title": "Therapy for children and families.",
-    "copy": "Nicole Breck, LCSW, offers in-person psychotherapy for children, teens and families, as well as adults and couples. Explore relationship difficulties, eating concerns and life transitions at her Fifth Avenue office, with weekday sessions into the evening.",
+    "copy": "Nicole Breck, LCSW, offers in-person psychotherapy for children, teens, families, adults and couples. Her work includes children’s emotional and behavioral concerns, relationships and life transitions. Sessions take place at her Fifth Avenue office, with weekday appointments into the evening.",
     "primaryCta": "Contact Nicole",
     "secondaryCta": "About Nicole"
   },
@@ -81,6 +81,7 @@
       "aboutHeading": "Making room for a different perspective",
       "bioParagraphs": [
         "When a familiar pattern keeps getting in the way, it can be hard to see another possibility. I work with clients to recognize self-defeating patterns, step back from immediate difficulties, and explore what they can change—and what is outside their control.",
+        "I work with children experiencing behavioral difficulties, depression, anxiety, family problems and transitions. Parents are involved in children’s treatment, including concerns around screen use. With teens, parent involvement is generally more limited. I exchange feedback with parents while respecting the young person’s confidentiality.",
         "My background includes work on an inpatient child psychiatry unit and postgraduate training in psychoanalytic psychotherapy, eating disorders, addictive and compulsive behaviors, and divorce mediation. My practice focuses on children and families, while also supporting adults and couples through relationship difficulties, recovery, and demanding work and life transitions.",
         "Therapy is a place to develop perspective and consider different ways of responding. I encourage a break from weekly sessions when appropriate, with room to use what you have learned in everyday life."
       ],
@@ -95,6 +96,8 @@
         "Family Therapy"
       ],
       "conditions": [
+        "Children’s Emotional & Behavioral Concerns",
+        "Parenting & Screen Use",
         "Eating Disorders",
         "Addiction & Recovery",
         "Relationship Difficulties",
@@ -117,8 +120,10 @@
       "acceptsNewPatients": true
     }
   ],
-  "conditionsIntro": "Eating concerns, recovery, relationship difficulties and life transitions are among the concerns Nicole works with.",
+  "conditionsIntro": "Children’s emotional and behavioral concerns, parenting challenges around screen use, eating concerns, recovery and relationship difficulties are among the reasons people seek care with Nicole.",
   "conditions": [
+    "Children’s Emotional & Behavioral Concerns",
+    "Parenting & Screen Use",
     "Eating Disorders",
     "Addiction & Recovery",
     "Relationship Difficulties",
@@ -133,6 +138,14 @@
     {
       "question": "What happens before the first session?",
       "answer": "Reach out by phone or email. Nicole will follow up to schedule an intake session to learn more about you or your child and what brings you to therapy."
+    },
+    {
+      "question": "How are parents involved in treatment?",
+      "answer": "Parents are involved in children’s treatment, while children’s confidentiality is respected. With adolescents, parent involvement is generally more limited and may increase during a crisis or when the teen is open to it. Nicole exchanges feedback with parents within the boundaries of confidentiality."
+    },
+    {
+      "question": "Can you help with concerns about children’s screen use?",
+      "answer": "Yes. Nicole approaches children’s screen-related concerns through work with parents."
     },
     {
       "question": "Where do sessions take place?",
@@ -224,7 +237,7 @@
     "items": [
       {
         "heading": "Children & teens",
-        "summary": "Therapy for school-age children and adolescents, from elementary through high school."
+        "summary": "Therapy for children and adolescents from elementary through high school. Children’s care addresses behavioral concerns, depression, anxiety, family difficulties and transitions. Parents take part in children’s treatment, with involvement generally more limited for teens."
       },
       {
         "heading": "Families & couples",

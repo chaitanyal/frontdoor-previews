@@ -27,6 +27,8 @@ All originals remain in [the supplied assessment folder](../../assessments/nicol
 
 - **S13:** User-approved replacement on 2026-11-30: “I do not accept insurance directly. I provide monthly superbills that you can submit to your insurance provider for potential out-of-network reimbursement—check with your plan to confirm your coverage.” Monthly superbills are now explicitly confirmed and supersede the earlier upon-request wording.
 
+- **S14:** [Nicole’s child/adolescent response](../../assessments/nicolebreck/sources/child-adolescent-response-2026-11-30.txt), supplied by the user on 2026-11-30. Confirms children’s presenting concerns, parent involvement, adolescent differences and confidentiality. Does not answer who attends intake.
+
 ## Field Evidence Ledger
 
 | Field | Proposed value | Status | Source | Observed | Notes |
@@ -38,6 +40,10 @@ All originals remain in [the supplied assessment folder](../../assessments/nicol
 | Payment | Private pay; $200/session, approximately one hour; superbills available | confirmed | S1 | 2026-11-30 | Explicit requested transition overrides S2; no carrier listings |
 | Couples fee | Same general session fee used, separate rate omitted | conflicting | S1 vs S2 ($250 couples) | 2026-11-30 | S1 says $200/session; confirm type-specific fees before launch |
 | Payment methods | Amex, Visa, Mastercard, cash | confirmed | S10, S12 | 2026-11-30 | Explicit user confirmation |
+| Children’s concerns | Behavioral concerns, depression, anxiety, transitions and family problems | confirmed | S14 | 2026-11-30 | Do not assign new diagnoses or all of these concerns to every age group |
+| Screen use | Children’s screen issues addressed through work with parents | confirmed | S14 | 2026-11-30 | Parenting focus; not a new screen-addiction diagnosis or a separate appointment type |
+| Parent involvement | Parents involved in children’s treatment; generally less involved with adolescents | confirmed | S14 | 2026-11-30 | Adolescent involvement may increase during crisis or with teen openness; feedback respects confidentiality |
+| Intake attendance | Omitted | unknown | S14 | 2026-11-30 | Third interview question unanswered |
 | Care setting | In-person at the office | confirmed | S1 | 2026-11-30 | Omit S2 online availability per interview preference; do not claim unavailable |
 | New-patient status | New Patients Welcome | confirmed | S7 | 2026-11-30 | Explicit user update; practice and solo-provider availability set true |
 | Intake | Phone or email; Nicole follows up to arrange an intake session | confirmed | S1 | 2026-11-30 | No instant booking, free consultation or response-time promise |
@@ -62,6 +68,8 @@ Solo psychotherapy practice. Use editorial-healthcare with reflective designVari
 Nicole Breck is the sole provider. LCSW appears separately from her name. Her approach focuses on identifying self-defeating patterns, stepping back for perspective, and distinguishing what is within her control. Translate “holding the frame” into clear approach language without inventing a treatment process. Include inpatient child psychiatry experience without naming an institution. Education dates remain here, not in display. Certificates: Psychoanalytic Psychotherapy (Contemporary Freudian Society); Eating Disorders, Addictive and Compulsive Behaviors (The William Alanson White Institute); Divorce Mediation training (Center for Mediation and Training). Do not market mediation as a separate service from training alone.
 
 ## Services and Conditions
+
+S14 adds children’s behavioral concerns, anxiety, depression, transitions and family difficulties. Screen-related concerns are framed as work with parents. Parent involvement is part of the care explanation; it does not establish a standalone parenting appointment or a specific therapy technique. Adolescents have generally more limited parent involvement, with crisis and teen openness named as factors. Preserve the provider’s confidentiality framing without inventing consent rules, legal exceptions or an absolute privacy guarantee. Specific adolescent presenting concerns remain unelaborated in this reply.
 
 Offer in-person individual, couples and family therapy, with child/adolescent emphasis. S1 supports the primary focus list. Do not import infertility, anger management, autism, OCD, trauma or every other S2 directory term into the focus list. No condition pages or invented routes. Substantive future concern pages require separate source-supported drafting.
 
