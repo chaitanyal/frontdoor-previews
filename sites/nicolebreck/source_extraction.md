@@ -29,6 +29,10 @@ All originals remain in [the supplied assessment folder](../../assessments/nicol
 
 - **S14:** [Nicole’s child/adolescent response](../../assessments/nicolebreck/sources/child-adolescent-response-2026-11-30.txt), supplied by the user on 2026-11-30. Confirms children’s presenting concerns, parent involvement, adolescent differences and confidentiality. Does not answer who attends intake.
 
+- **S15:** [Nicole’s supplied chair portrait](../../assessments/nicolebreck/sources/nicole-wicker-chair-original.png) and [selected first AI headshot](../../assessments/nicolebreck/sources/nicole-headshot-first-ai-edited.png). User approved the first headshot for the website on 2026-11-30 and supplied Nicole’s email consent. Replaces S4 in published provider imagery. AI reconstruction may alter facial details.
+
+- **S16:** User-approved revised waves header on 2026-11-30. `shoreline-v2.png` is an AI-generated atmospheric scene, edited from the generated shoreline concept. Prompts and provenance remain under `assessments/nicolebreck/sources/hero-concepts-2026-11-30/`. No verified location or practice connection is asserted. Published as responsive WebP assets; office exterior remains S6.
+
 ## Field Evidence Ledger
 
 | Field | Proposed value | Status | Source | Observed | Notes |
@@ -56,8 +60,9 @@ All originals remain in [the supplied assessment folder](../../assessments/nicol
 | Focuses | Eating disorders, addiction/recovery, relationships, money conflicts, divorce/family transitions, high-pressure careers | confirmed | S1 | 2026-11-30 | Concise subset, not full directory keyword list |
 | Practice-wide service area | Omitted | unknown | S1, S2 | 2026-11-30 | School referral aspirations do not establish affiliation or coverage |
 | Patient forms/resources | None configured | unknown | S1 | 2026-11-30 | Do not invent forms or policies |
-| Portrait | Nicole portrait | corroborated | S4, S2 | 2026-11-30 | Resolution limitation recorded |
-| Hero and office asset | Supplied exterior of 96 Fifth Avenue | confirmed | S1, S5 | 2026-11-30 | User-approved AI edit of supplied location photo; people removed; attribution retained in asset |
+| Portrait | User-selected first AI headshot of Nicole | user-approved | S15 | 2026-11-30 | Replaces low-resolution S4; retained original and edited source |
+| Hero asset | Revised waves scene | user-approved | S16 | 2026-11-30 | Generated atmospheric imagery, not a verified location |
+| Office asset | Supplied exterior of 96 Fifth Avenue | confirmed | S1, S5, S6 | 2026-11-30 | User-approved AI edit of supplied location photo; people removed; attribution retained in asset |
 
 ## Practice Facts
 
@@ -87,7 +92,7 @@ No booking or portal destination exists in the sources. Provider CTA labels say 
 
 ## Images and Asset Candidates
 
-Use S6, the user-approved AI-edited version of S5 with people removed, as the hero and office exterior. Convert to WebP; retain attribution in the asset and both the original and edited PNG outside the published folder. The edit reconstructs parts of the scene and is not documentary evidence of architectural details. Use S4 as provider portrait without upscaling the stored file. No placeholder assets. Rights for S5 and higher-resolution portrait remain internal follow-up items.
+Use S6, the user-approved AI-edited version of S5 with people removed, as the office exterior. Use S16’s revised waves scene for the hero, with responsive WebP variants. Convert to WebP; retain attribution in the asset and both the original and edited PNG outside the published folder. The edit reconstructs parts of the scene and is not documentary evidence of architectural details. Use the user-selected first AI headshot from S15 as the provider portrait, converted to WebP. Original and edited PNGs remain in retained evidence. No placeholder assets. Rights for S5 remain an internal follow-up item.
 
 ## Content and SEO Migration
 
