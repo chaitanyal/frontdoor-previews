@@ -33,7 +33,7 @@
         "./assets/styles.css",
         "./images/hero/shoreline-v2.webp",
         "./images/office/96-fifth-avenue.webp",
-        "./images/providers/nicole-breck.webp",
+        "./images/providers/nicole-breck-headshot-v1.webp",
         "./privacy/",
         "./providers/nicole-breck/",
         "./terms/",
@@ -130,11 +130,11 @@
       "robots": "noindex, nofollow",
       "canonical": "https://frontdoor.health/previews/nicolebreck/providers/nicole-breck/",
       "openGraphUrls": {
-        "image": "https://frontdoor.health/previews/nicolebreck/images/providers/nicole-breck.webp",
+        "image": "https://frontdoor.health/previews/nicolebreck/images/providers/nicole-breck-headshot-v1.webp",
         "url": "https://frontdoor.health/previews/nicolebreck/providers/nicole-breck/"
       },
       "twitterUrls": {
-        "image": "https://frontdoor.health/previews/nicolebreck/images/providers/nicole-breck.webp"
+        "image": "https://frontdoor.health/previews/nicolebreck/images/providers/nicole-breck-headshot-v1.webp"
       },
       "jsonLd": {
         "count": 3,
@@ -154,7 +154,7 @@
         "../../assets/fonts/inter-latin.woff2",
         "../../assets/fonts/newsreader-latin.woff2",
         "../../assets/styles.css",
-        "../../images/providers/nicole-breck.webp",
+        "../../images/providers/nicole-breck-headshot-v1.webp",
         "../../privacy/",
         "../../terms/",
         "/shared/analytics.js",
@@ -222,7 +222,7 @@
     "images/hero/shoreline-v2-800.webp",
     "images/hero/shoreline-v2.webp",
     "images/office/96-fifth-avenue.webp",
-    "images/providers/nicole-breck.webp",
+    "images/providers/nicole-breck-headshot-v1.webp",
     "index.html",
     "privacy/index.html",
     "providers/nicole-breck/index.html",
