@@ -2,6 +2,9 @@
 /**
  * Homepage office details and optional FAQs from config.location and config.faqs.
  * Includes contact cards and optional Google ratings; fictional demos disable contact actions and omit reviews/status.
+ * Nicole Breck's chair photo drove the portrait defaults: 4:3 frame, center 85% focal position.
+ * These apply to every portrait office image in previews and production; landscape/square images retain the original framing.
+ * If another practice needs a different crop, move these defaults into optional practice configuration rather than retuning them globally.
  */
 import { imageDimensions } from '../../lib/image-dimensions.mjs';
 import {
@@ -42,13 +45,19 @@ const officeDimensions = await imageDimensions(`sites/${config.practice.slug}/${
     </div>
     <div class="mt-12 grid grid-cols-1 gap-8 lg:grid-cols-2">
       <div class="soft-card overflow-hidden">
-        <div class="relative h-72 overflow-hidden">
+        <div
+          class="relative h-72 overflow-hidden"
+          style={officeDimensions.height > officeDimensions.width
+            ? { height: 'auto', aspectRatio: '4 / 3' }
+            : undefined}
+        >
           <img
             {...officeDimensions}
             src={location.officeImage}
             alt={location.officeImageAlt}
             loading="lazy"
             class="image-treatment h-full w-full object-cover"
+            style={officeDimensions.height > officeDimensions.width ? { objectPosition: 'center 85%' } : undefined}
           />
           <div
             class="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-slate-950/15 to-transparent"

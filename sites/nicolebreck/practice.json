@@ -168,8 +168,8 @@
   ],
   "location": {
     "title": "Visit the Fifth Avenue office.",
-    "officeImage": "./images/office/96-fifth-avenue.webp",
-    "officeImageAlt": "Entrance of 96 Fifth Avenue in New York",
+    "officeImage": "./images/office/reading-nook.webp",
+    "officeImageAlt": "A leather chair and ottoman in Nicole’s office, with sage walls, warm lighting and bookshelves",
     "directionsHref": "https://www.google.com/maps/search/?api=1&query=96+Fifth+Avenue+New+York+NY+10011",
     "timeZone": "America/New_York",
     "hours": [

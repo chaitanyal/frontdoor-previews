@@ -33,6 +33,8 @@ All originals remain in [the supplied assessment folder](../../assessments/nicol
 
 - **S16:** User-approved revised waves header on 2026-11-30. `shoreline-v2.png` is an AI-generated atmospheric scene, edited from the generated shoreline concept. Prompts and provenance remain under `assessments/nicolebreck/sources/hero-concepts-2026-11-30/`. No verified location or practice connection is asserted. Published as responsive WebP assets; office exterior remains S6.
 
+- **S17:** [Nicole’s supplied office reading-nook image](../../assessments/nicolebreck/Cozy%20Sage%20Reading%20Nook.png), supplied by the user on 2026-12-02 with Nicole’s request to replace the building entrance image in the office section. Published as `images/office/reading-nook.webp`; supersedes S6 for this section.
+
 ## Field Evidence Ledger
 
 | Field | Proposed value | Status | Source | Observed | Notes |
@@ -62,7 +64,7 @@ All originals remain in [the supplied assessment folder](../../assessments/nicol
 | Patient forms/resources | None configured | unknown | S1 | 2026-11-30 | Do not invent forms or policies |
 | Portrait | User-selected first AI headshot of Nicole | user-approved | S15 | 2026-11-30 | Replaces low-resolution S4; retained original and edited source |
 | Hero asset | Revised waves scene | user-approved | S16 | 2026-11-30 | Generated atmospheric imagery, not a verified location |
-| Office asset | Supplied exterior of 96 Fifth Avenue | confirmed | S1, S5, S6 | 2026-11-30 | User-approved AI edit of supplied location photo; people removed; attribution retained in asset |
+| Office asset | Nicole’s supplied reading-nook image | user-approved | S17 | 2026-12-02 | Replaces the building entrance image in the office section |
 
 ## Practice Facts
 
@@ -92,7 +94,7 @@ No booking or portal destination exists in the sources. Provider CTA labels say 
 
 ## Images and Asset Candidates
 
-Use S6, the user-approved AI-edited version of S5 with people removed, as the office exterior. Use S16’s revised waves scene for the hero, with responsive WebP variants. Convert to WebP; retain attribution in the asset and both the original and edited PNG outside the published folder. The edit reconstructs parts of the scene and is not documentary evidence of architectural details. Use the user-selected first AI headshot from S15 as the provider portrait, converted to WebP. Original and edited PNGs remain in retained evidence. No placeholder assets. Rights for S5 remain an internal follow-up item.
+Use S17, Nicole’s supplied reading-nook image, for the office section. S6, the previous exterior image, remains retained. Use S16’s revised waves scene for the hero, with responsive WebP variants. Convert to WebP; retain attribution in the asset and both the original and edited PNG outside the published folder. The edit reconstructs parts of the scene and is not documentary evidence of architectural details. Use the user-selected first AI headshot from S15 as the provider portrait, converted to WebP. Original and edited PNGs remain in retained evidence. No placeholder assets. Rights for S5 remain an internal follow-up item.
 
 ## Content and SEO Migration
 
