@@ -34,6 +34,18 @@ export function providerImageMetadata(provider) {
   };
 }
 
+export function soloShareImage(config) {
+  const providers = config.providers || [];
+  if (config.seo?.ogImage || providers.length !== 1 || providers[0].seo?.ogImage) return null;
+  const provider = providers[0];
+  if (!provider.image?.startsWith('./images/')) return null;
+  return {
+    source: provider.image,
+    image: './images/social/solo-portrait.webp',
+    imageAlt: providerImageMetadata(provider).imageAlt,
+  };
+}
+
 export function homepageImageMetadata(config) {
   const providers = config.providers || [];
   const configuredImage = config.seo?.ogImage;
@@ -56,6 +68,8 @@ export function homepageImageMetadata(config) {
   }
 
   if (providers.length === 1) {
+    const solo = soloShareImage(config);
+    if (solo) return { image: solo.image, imageAlt: solo.imageAlt };
     return providerImageMetadata(providers[0]);
   }
 

@@ -5,8 +5,6 @@
     "description": "Patient-centered specialty care for adults and families in City, State.",
     "siteUrl": "https://frontdoor.health/previews/practice-slug/",
     "allowIndexing": false,
-    "ogImage": "./images/hero/hero.webp",
-    "ogImageAlt": "Practice Name specialty care in City, State",
     "locale": "en_US"
   },
   "practice": {

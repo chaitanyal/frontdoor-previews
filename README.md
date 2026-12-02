@@ -167,9 +167,16 @@ northwestpsychiatry  structured-clinical
 ### Practice and provider search images
 
 `seo.ogImage` and `seo.ogImageAlt` describe the practice homepage. When
-`seo.ogImage` is omitted, a single-provider practice uses that provider's image;
+`seo.ogImage` is omitted, a single-provider practice uses an automatically generated
+600 × 600 top-aligned square crop of its local provider portrait. The build writes
+`images/social/solo-portrait.webp` without changing the original portrait.
+A provider-level `seo.ogImage` override or a nonlocal portrait is used as supplied;
 a multi-provider practice uses `hero.image`. An explicit homepage image always
 wins. `seo.defaultOgImage` is not supported.
+
+For solo practices, set `seo.title` to the verified clinician name, credentials,
+service, and city (for example, “Nicole Breck, LCSW | Psychotherapy in New York City”).
+Share titles use this text; location in the description alone may not appear in messaging previews.
 
 Every provider requires `image` and `imageAlt`. Provider pages use
 `provider.seo.ogImage` when configured and otherwise use `provider.image`.

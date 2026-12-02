@@ -4,6 +4,8 @@ import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { performance } from 'node:perf_hooks';
+import sharp from 'sharp';
+import { soloShareImage } from '../src/lib/seo.mjs';
 import { buildName, timed } from './verification/state.mjs';
 import {
   listEligiblePreviewSlugs,
@@ -238,7 +240,17 @@ for (const practiceId of practiceIds) {
     });
   }
 
-  const { theme } = await readPractice(practiceId);
+  const { config, theme } = await readPractice(practiceId);
+  const solo = soloShareImage(config);
+  if (solo) {
+    const sharePath = path.join(destinationRoot, solo.image);
+    await mkdir(path.dirname(sharePath), { recursive: true });
+    await sharp(path.join(repoRoot, 'sites', practiceId, solo.source))
+      .rotate()
+      .resize(600, 600, { fit: 'cover', position: 'top' })
+      .webp({ quality: 85 })
+      .toFile(sharePath);
+  }
   for (const fontFile of theme.fontFiles ?? []) {
     const fontSource = path.join(repoRoot, 'shared', 'fonts', fontFile);
     if (!existsSync(fontSource)) {

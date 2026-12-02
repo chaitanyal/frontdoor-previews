@@ -25,6 +25,7 @@ import {
   homepageImageMetadata,
   providerImageMetadata,
   socialMetadata,
+  soloShareImage,
   webPageSchema,
 } from '../../src/lib/seo.mjs';
 import {
@@ -89,6 +90,7 @@ test.describe.serial('Astro verification foundation', () => {
       'about/',
       'case-studies/',
       'case-studies/drdronavalli/',
+      'mental-health-website-design/',
       'privacy/',
       'transformations/',
     ]);
@@ -374,12 +376,16 @@ test.describe.serial('Astro verification foundation', () => {
     };
 
     expect(homepageImageMetadata(baseConfig)).toEqual({
-      image: provider.image,
+      image: './images/social/solo-portrait.webp',
       imageAlt: provider.imageAlt,
     });
     expect(socialMetadata(baseConfig).image).toBe(
-      'https://example.com/images/providers/single.webp',
+      'https://example.com/images/social/solo-portrait.webp',
     );
+    expect(soloShareImage(baseConfig).source).toBe(provider.image);
+    expect(soloShareImage({ ...baseConfig, providers: [] })).toBeNull();
+    const remotePortrait = { ...provider, image: 'https://example.org/portrait.jpg' };
+    expect(soloShareImage({ ...baseConfig, providers: [remotePortrait] })).toBeNull();
 
     const multiProvider = {
       ...baseConfig,
@@ -396,6 +402,7 @@ test.describe.serial('Astro verification foundation', () => {
       image: multiProvider.hero.image,
       imageAlt: multiProvider.hero.imageAlt,
     });
+    expect(soloShareImage(multiProvider)).toBeNull();
 
     const explicitHomepage = {
       ...multiProvider,
@@ -409,6 +416,7 @@ test.describe.serial('Astro verification foundation', () => {
       image: './images/practice/team.webp',
       imageAlt: 'The Example Practice care team',
     });
+    expect(soloShareImage({ ...baseConfig, seo: explicitHomepage.seo })).toBeNull();
 
     const providerOverride = {
       ...provider,
@@ -421,6 +429,8 @@ test.describe.serial('Astro verification foundation', () => {
       image: providerOverride.seo.ogImage,
       imageAlt: providerOverride.seo.ogImageAlt,
     });
+    expect(soloShareImage({ ...baseConfig, providers: [providerOverride] })).toBeNull();
+    expect(homepageImageMetadata({ ...baseConfig, providers: [providerOverride] })).toEqual(providerImageMetadata(providerOverride));
 
     const social = socialMetadata(baseConfig);
     expect(webPageSchema(social, 'https://example.com/#clinic')).toMatchObject({

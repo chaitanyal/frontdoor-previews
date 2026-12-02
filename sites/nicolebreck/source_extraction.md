@@ -35,6 +35,8 @@ All originals remain in [the supplied assessment folder](../../assessments/nicol
 
 - **S17:** [Nicole’s supplied office reading-nook image](../../assessments/nicolebreck/Cozy%20Sage%20Reading%20Nook.png), supplied by the user on 2026-12-02 with Nicole’s request to replace the building entrance image in the office section. Published as `images/office/reading-nook.webp`; supersedes S6 for this section.
 
+- **S18:** User-approved homepage/share title on 2026-12-02: “Nicole Breck, LCSW | Psychotherapy near Union Square, NYC”. [Building manager’s listing](https://www.solil.com/wp-content/uploads/2024/11/96-Fifth-Avenue-P01M.pdf) places 96 Fifth Avenue between East 14th and East 15th Streets; [CityRealty](https://www.cityrealty.com/nyc/flatiron-union-square/mayfair-fifth-96-fifth-avenue/6688) identifies the building with Flatiron/Union Square. “Near Union Square” describes the office location, not a practice-wide service area.
+
 ## Field Evidence Ledger
 
 | Field | Proposed value | Status | Source | Observed | Notes |
