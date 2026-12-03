@@ -649,6 +649,43 @@ test('@analytics mental health examples carry all landing UTMs and retain campai
 });
 
 
+test('@analytics specialty landing pages retain their audience and preview return path', async ({ context }) => {
+  skipUnless('marketing');
+  const page = await context.newPage();
+  await installDeterministicBrowser(page, { preventExternalNavigation: false });
+  const network = await installMockNetwork(page);
+  for (const [route, title, heading, slug, specialty] of [
+    ['therapy-website-design', 'Therapy Website Design', 'Website design for therapists and psychologists', 'mayabennett', 'Mental Health'],
+    ['psychiatry-website-design', 'Psychiatry Website Design', 'Website design for psychiatry practices', 'westlakepsychiatry', 'Psychiatry'],
+  ]) {
+    await page.goto(`https://frontdoor.health/${route}/?utm_source=google&utm_medium=cpc&utm_campaign=specialty-test`);
+    await expect(page).toHaveTitle(`${title} | FrontDoor Health`);
+    await expect(page.locator('h1')).toHaveText(heading);
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', `https://frontdoor.health/${route}/`);
+    await expect(page.locator('#examples article')).toHaveCount(1);
+    await expect(page.locator('#specialty')).toHaveValue(specialty);
+    const example = page.locator('#examples article > a');
+    const destination = new URL(await example.getAttribute('href'), page.url());
+    expect(destination.pathname).toBe(`/previews/${slug}/`);
+    expect(destination.searchParams.get('preview_source')).toBe(route);
+    expect(destination.searchParams.get('utm_campaign')).toBe('specialty-test');
+    await example.click();
+    await expect(page.locator('.concept-notice a')).toHaveAttribute('href', `https://frontdoor.health/${route}/#contact`);
+    await page.goto(`https://frontdoor.health/previews/${slug}/privacy/`);
+    await page.locator('.concept-notice a').click();
+    await expect(page).toHaveURL(`https://frontdoor.health/${route}/#contact`);
+    await expect(page.locator('#preview-request-form')).toBeVisible();
+    network.setPreviewRequestResponse({ status: 200, json: { ok: true, accepted: true } });
+    await page.locator('#name').fill('Verification Tester');
+    await page.locator('#practiceName').fill('Review Clinic');
+    await page.locator('#email').fill('verification@example.com');
+    await page.locator('#preview-request-submit').click();
+    await expect(page.locator('#preview-request-status')).toHaveText('Thanks for requesting a preview. We’ll email you to confirm what you need before we build it.');
+    expect(network.apiRequests.at(-1).payload).toMatchObject({ specialty, utm_campaign: 'specialty-test' });
+  }
+});
+
+
 test('@analytics examples return landing-page visitors to its form across nested pages', async ({ context }) => {
   skipUnless('marketing');
   const page = await context.newPage();

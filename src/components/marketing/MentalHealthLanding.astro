@@ -1,0 +1,319 @@
+---
+import HomeHeader from './HomeHeader.astro';
+import MarketingFooter from './MarketingFooter.astro';
+import PreviewRequestForm from './PreviewRequestForm.astro';
+import MarketingLayout from '../../layouts/MarketingLayout.astro';
+import { loadMarketingData, marketingCanonical } from '../../lib/marketing-data.mjs';
+
+const { marketing } = await loadMarketingData(process.cwd());
+// Shares the existing offer and form across specialty-specific ad landing pages.
+const { audience = 'mental-health' } = Astro.props;
+const route = `${audience}-website-design`;
+const specialty = audience === 'psychiatry' ? 'Psychiatry' : 'Mental Health';
+const heading = audience === 'therapy' ? 'Website design for therapists and psychologists'
+  : audience === 'psychiatry' ? 'Website design for psychiatry practices'
+  : 'Custom website for your mental health practice';
+const introduction = audience === 'therapy'
+  ? 'Help prospective clients understand your approach, fees, and how to request a consultation.'
+  : audience === 'psychiatry'
+  ? 'Help patients understand your services, clinicians, insurance, and how to request an appointment.'
+  : 'Turn website visits into appointment requests. Help patients find clear answers about services, fees, and insurance before they call.';
+const title = audience === 'therapy' ? 'Therapy Website Design | FrontDoor Health'
+  : audience === 'psychiatry' ? 'Psychiatry Website Design | FrontDoor Health'
+  : 'Custom Website for Your Mental Health Practice | FrontDoor Health';
+const description = audience === 'therapy'
+  ? 'Custom websites for therapists, counselors, and psychologists. Copywriting, design, launch, and maintenance. Request your free preview.'
+  : audience === 'psychiatry'
+  ? 'Custom websites for psychiatrists and psychiatric nurse practitioners. Copywriting, design, launch, and maintenance. Request your free preview.'
+  : 'Get a custom website for your mental health practice. FrontDoor Health handles copy, design, launch, and maintenance. Request your free preview.';
+const canonical = marketingCanonical(marketing, route);
+const allExamples = [
+  {
+    name: 'Maya Bennett Psychology',
+    label: 'Solo Practice',
+    slug: 'mayabennett',
+    image: 'maya-desktop.webp',
+    alt: 'Maya Bennett Psychology homepage with a quiet landscape and an introduction to the practice’s approach to therapy.',
+    description: 'Meet Dr. Bennett, explore her approach, and check fees before requesting a consultation.',
+  },
+  {
+    name: 'Westlake Psychiatry & Therapy',
+    label: 'Group Practice',
+    slug: 'westlakepsychiatry',
+    image: 'westlake-desktop.webp',
+    alt: 'Westlake Psychiatry & Therapy website introducing psychiatry, therapy, and a multidisciplinary care team.',
+    description: 'Meet the team, compare services, and check insurance before requesting an appointment.',
+  },
+];
+const examples = audience === 'therapy' ? [allExamples[0]] : audience === 'psychiatry' ? [allExamples[1]] : allExamples;
+const examplesHeading = audience === 'therapy' ? 'Explore a therapy practice website'
+  : audience === 'psychiatry' ? 'Explore a psychiatry practice website' : 'Explore solo and group practice websites';
+const audienceCopy = audience === 'therapy' ? 'Built for therapists, counselors, and psychologists in solo and group practices.'
+  : audience === 'psychiatry' ? 'Built for psychiatrists and psychiatric nurse practitioners in solo and group practices.'
+  : 'Built for therapists, counselors, psychologists, psychiatrists, and psychiatric nurse practitioners.';
+const plans = [
+  { name: 'Solo practice', price: '$2,000', scope: 'Up to 5 pages, including your clinician profile and services.' },
+  { name: 'Group practice', price: '$5,000', scope: 'Team directory, up to 5 clinician profiles, and up to 12 pages.' },
+];
+const previewCta = 'Request your free preview';
+const faqs = [
+  ['How much work will I need to do?', 'You’ll talk us through your practice and review the copy before launch. We handle the writing, design, domain setup, and launch.'],
+  ['What will we talk about before you write my website?', 'We’ll ask whether you work solo or with a team, which services you offer, and what makes your approach to care distinctive. We’ll also discuss your background and, if you have a team, theirs.'],
+  ['How is FrontDoor Health different from Squarespace or a web design agency?', 'With a DIY builder like Squarespace, you write the copy, source images and other materials, and choose fonts and colors. An agency can handle the build, but you may still spend time coordinating meetings, gathering materials, and managing rounds of feedback. With FrontDoor Health, you talk us through your practice and review the result. We write the copy, handle the visuals and design, and launch the site. You get clear pricing and a free personalized preview before you commit.'],
+  ['Will the website feel like my practice?', 'We shape the writing and design around your approach to care and the people you serve. Your personalized preview shows how that comes together.'],
+  ['What if I want changes after seeing the preview?', 'We encourage feedback. It’s essential to making sure the website accurately reflects your practice. The preview gives you something concrete to react to, so you can point to what feels right and what you’d like us to change. The preview is free, with no commitment.'],
+  ['Can you help if I’m opening a new practice?', 'Yes. We can start with a conversation about your practice and help you choose a domain.'],
+  ['Can you replace my website and keep my domain?', 'Yes. You can keep your existing web address, and we’ll handle connecting it to your new site. We’ll reuse as much of your current content as we can and confirm which patient links should carry over.'],
+  ['Can patients keep using our current scheduling tools and portal?', audience === 'mental-health'
+    ? 'Yes. We’ll confirm which tools you use and connect your existing EHR portal, scheduling, intake, and payment tools to your new website.'
+    : 'Yes. You keep your existing tools. We add links to your patient portal, scheduling, intake, and payment pages.'],
+  ['How do you make the website accessible?', 'We design for accessibility from the start, with readable text, clear contrast, keyboard navigation, and headings that help screen reader users find their way.'],
+  ['When will my website be ready?', 'Your free preview will be ready one week after we talk and confirm the key details. Once you approve it, we can usually launch within another week if you don’t need major changes.'],
+  ['What if a clinician joins or leaves after launch?', 'We can update clinician profiles and your team directory. We’ll confirm what ongoing maintenance covers before launch.'],
+];
+---
+
+<MarketingLayout
+  assetPrefix=".."
+  bodyClass="bg-warm-50 font-sans text-slate-950 antialiased"
+  canonical={canonical}
+  description={description}
+  image={new URL(`/assets/mental-health/${examples[0].image}`, canonical).toString()}
+  imageAlt={examples[0].alt}
+  includeGoogleAdsConversion
+  includeLucide
+  includeTurnstile
+  locale={marketing.seo.locale}
+  siteName={marketing.seo.siteName}
+  title={title}
+  jsonLd={{
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    name: heading,
+    serviceType: 'Website design, domain setup, business profile setup, search visibility, hosting, and maintenance',
+    description,
+    url: canonical,
+    provider: { '@type': 'Organization', name: 'FrontDoor Health', url: marketingCanonical(marketing) },
+  }}
+>
+  <HomeHeader homeHref="../" assetPrefix=".." previewLabel="Get Your Free Preview" sectionLabel="" />
+  <main id="main-content" tabindex="-1">
+    <section class="overflow-hidden bg-warm-100 px-5 pb-8 pt-10 lg:px-8 lg:pb-10 lg:pt-20">
+      <div class="mx-auto grid max-w-7xl gap-y-5 lg:grid-cols-[1fr_1fr] lg:gap-x-16">
+        <div>
+          <h1 class="text-[2.65rem] font-bold leading-[1.06] tracking-tight md:text-6xl lg:text-[4rem]">{heading}</h1>
+          <p class="mt-6 max-w-xl text-lg leading-8 text-slate-600">{introduction}</p>
+          <p class="mt-4 max-w-xl text-base font-semibold leading-7 text-slate-700">We write copy, design, and launch your site. You review and approve.</p>
+          <div class="mt-8 flex flex-col gap-3 sm:items-start">
+            <a href="#contact" class="inline-flex justify-center rounded-2xl bg-brand-700 px-6 py-3.5 font-semibold text-white shadow-sm hover:bg-brand-900">{previewCta}</a>
+            <p class="text-sm leading-6 text-slate-600">Get a personalized website preview for your practice. No payment or commitment required.</p>
+          </div>
+        </div>
+        <figure class="self-center lg:col-start-2 lg:row-start-1 lg:row-span-2">
+          <div class="aspect-video overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xl">
+            <a id="practice-overview" href="https://video.frontdoor.health/frontdoor-mental-health-720p.mp4" aria-label="Play FrontDoor overview" class="relative block h-full w-full focus-visible:outline-offset-[-4px]">
+              <img src="../assets/mental-health/overview.webp" width="896" height="504" alt="" fetchpriority="high" class="block h-full w-full" />
+              <span class="absolute inset-0 bg-slate-950/15" aria-hidden="true"></span>
+              <span class="overview-play" aria-hidden="true">▶ Watch overview · 0:58</span>
+              <span id="video-retry" hidden role="status" class="absolute inset-x-0 bottom-0 bg-brand-900 px-3 py-2 text-center text-sm text-white">Video couldn’t load. Select to retry.</span>
+            </a>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section id="examples" class="scroll-mt-16 bg-warm-100 px-5 pb-12 pt-8 lg:px-8 lg:pb-16 lg:pt-10">
+      <div class="mx-auto max-w-7xl">
+        <div class="max-w-3xl">
+          <h2 class="text-3xl font-bold leading-tight tracking-tight md:text-5xl">{examplesHeading}</h2>
+          <p class="mt-3 text-sm leading-6 text-slate-600">{audienceCopy}</p>
+          <p class="mt-4 text-lg leading-8 text-slate-600">See how a FrontDoor site answers the questions patients often call about: What do you treat? What does it cost? How do I get started?</p>
+        </div>
+        <div class:list={["mt-6 grid gap-6 lg:mt-10 lg:gap-8", examples.length > 1 ? "md:grid-cols-2" : "max-w-4xl"]}>
+          {examples.map((example) => (
+            <article class="min-w-0 overflow-hidden rounded-[28px] border border-slate-200 bg-warm-50">
+              <a href={`../previews/${example.slug}/?preview_source=${route}&utm_source=frontdoor.health&utm_medium=referral&utm_campaign=${route}&utm_content=${example.slug}`} class="group block rounded-[28px] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-inset focus-visible:ring-brand-700" aria-label={`Explore the ${example.label.toLowerCase()}: ${example.name}`}>
+                <div class="border-b border-slate-200 bg-warm-200 p-4 sm:p-6">
+                  <div class="mb-4 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+                    <p class="text-sm font-semibold uppercase tracking-wide text-sage-700">{example.label}</p>
+                    <span class="inline-flex min-h-[44px] items-center gap-2 text-sm font-semibold text-brand-700 group-hover:text-brand-900"><span class="underline decoration-brand-700/30 underline-offset-4">Explore the {example.label.toLowerCase()}</span> <span aria-hidden="true">→</span></span>
+                  </div>
+                  <img src={`../assets/mental-health/${example.image}`} width="1440" height="1000" alt={example.alt} loading="lazy" class="w-full rounded-lg border border-slate-200 shadow-sm" />
+                </div>
+                <div class="p-6 sm:p-8">
+                  <h3 class="text-2xl font-bold tracking-tight">{example.name}</h3>
+                  <p class="mt-4 text-base leading-7 text-slate-600">{example.description}</p>
+                </div>
+              </a>
+            </article>
+          ))}
+        </div>
+        <a href="#contact" class="mt-8 inline-flex justify-center rounded-2xl bg-brand-700 px-6 py-3.5 font-semibold text-white hover:bg-brand-900">{previewCta}</a>
+      </div>
+    </section>
+
+    <section id="pricing" class="scroll-mt-16 bg-white px-5 py-12 lg:px-8 lg:py-20" aria-labelledby="pricing-title">
+      <div class="mx-auto max-w-7xl">
+        <div id="what" class="scroll-mt-24"><h2 id="pricing-title" class="text-3xl font-bold tracking-tight md:text-5xl">What does a practice website cost?</h2></div>
+        <div class="mt-6 grid gap-6 md:grid-cols-2 lg:mt-10">
+          {plans.map(plan => (
+            <article class="flex flex-col items-start rounded-[28px] border border-slate-200 bg-white p-6 sm:p-8">
+              <h3 class="text-2xl font-bold">{plan.name}</h3>
+              <p class="mt-4 text-4xl font-bold text-brand-700">{plan.price}</p>
+              <p class="mt-1 text-sm text-slate-600">One-time fee for copywriting, design, and launch</p>
+              <p class="mt-1 text-sm text-slate-600">Plus $49/month for hosting and maintenance</p>
+              <p class="mt-5 text-base leading-7">{plan.scope}</p>
+            </article>
+          ))}
+        </div>
+        <details id="launch-package" open class="group mt-6 scroll-mt-24 rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">
+          <summary class="flex min-h-[44px] cursor-pointer list-none items-center justify-between gap-4 text-xl font-bold">
+            What’s included in both packages?
+            <span aria-hidden="true" class="text-2xl font-normal text-sage-700 group-open:rotate-45">+</span>
+          </summary>
+          <ul class="mt-3 list-disc space-y-1 pl-5 text-base leading-7 text-slate-600">
+            <li>Fast pages that work well on phones, with search optimization for your practice.</li>
+            <li>We connect your domain.</li>
+            <li>We set up or update your Google Business Profile if your practice qualifies.</li>
+            <li>We link to the tools patients use to book, fill out forms, and pay.</li>
+          </ul>
+        </details>
+        <div class="mt-6 rounded-2xl bg-sage-100 p-6 sm:p-8">
+          <h3 class="text-xl font-bold">What monthly hosting and maintenance covers</h3>
+          <p class="mt-2 text-base leading-7">Includes hosting, security, troubleshooting, and routine updates to your hours, services, and clinician profiles.</p>
+        </div>
+      </div>
+    </section>
+
+    <PreviewRequestForm
+      compactOnMobile
+      fixedSpecialty={specialty}
+      heading={audience === 'therapy' ? 'Get a free therapy website preview' : audience === 'psychiatry' ? 'Get a free psychiatry website preview' : 'Get a free website preview'}
+      showEyebrow={false}
+      submitText={previewCta}
+      successMessage="Thanks for requesting a preview. We’ll email you to confirm what you need before we build it."
+    >
+      <div slot="summary" class="mt-5 text-lg leading-8 text-blue-100">
+        <p>See your practice’s custom website before you commit.</p>
+        <ol class="mt-4 list-decimal space-y-3 pl-6">
+          <li><strong>A 30-minute conversation</strong> to learn about your practice.</li>
+          <li><strong>Your preview within a week</strong> once we talk and confirm the details.</li>
+          <li><strong>Launch when you’re ready.</strong> Approve your site and pay for your package. We’ll handle the launch.</li>
+        </ol>
+        <p class="mt-4">We’ll email you to arrange a conversation. No payment or commitment required.</p>
+      </div>
+    </PreviewRequestForm>
+
+    <section class="bg-white px-5 py-12 lg:px-8 lg:py-20" aria-labelledby="faq-title">
+      <div class="mx-auto grid max-w-7xl gap-6 lg:grid-cols-[0.7fr_1.3fr] lg:gap-16">
+        <div>
+          <h2 id="faq-title" class="text-3xl font-bold leading-tight tracking-tight md:text-5xl">Common questions</h2>
+        </div>
+        <div class="divide-y divide-slate-200 border-y border-slate-200">
+          {faqs.map(([question, answer], index) => (
+            <details class="group py-3 lg:py-5" open={index === 0}>
+              <summary class="flex min-h-[44px] cursor-pointer list-none items-center justify-between gap-5 text-lg font-semibold leading-7 tracking-tight">
+                {question}<span class="shrink-0 text-2xl font-normal text-sage-700 group-open:rotate-45" aria-hidden="true">+</span>
+              </summary>
+              <p class="mt-3 pr-8 text-base leading-7 text-slate-600">{answer}</p>
+            </details>
+          ))}
+        </div>
+      </div>
+    </section>
+  </main>
+  <MarketingFooter homeHref="../" privacyHref="../privacy/" contactHref="#contact" showHome />
+
+  <style is:inline>
+    #practice-overview .overview-play {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      display: grid;
+      place-items: center;
+      min-height: 3.5rem;
+      padding: 0.875rem 1.5rem;
+      border-radius: 9999px;
+      background: #1e395d;
+      color: white;
+      font-weight: 600;
+      white-space: nowrap;
+      box-shadow: 0 2px 10px rgb(0 0 0 / 25%);
+    }
+    #practice-overview:is(:hover, :focus-visible) .overview-play {
+      background: #142a46;
+    }
+  </style>
+
+  <script is:inline>
+    const form = document.getElementById('preview-request-form');
+    const production = ['frontdoor.health', 'www.frontdoor.health'].includes(location.hostname);
+    if (production) {
+      // Reuse the same anonymous tab session across visits to the example sites.
+      let session = crypto.randomUUID();
+      try {
+        session = sessionStorage.getItem('fdh_session_id') || session;
+        sessionStorage.setItem('fdh_session_id', session);
+      } catch { /* When storage is unavailable, correlate within this page only. */ }
+      form.dataset.analyticsSession = session;
+    }
+
+    function trackOverview(eventType) {
+      if (!production) return;
+      let campaign;
+      try { campaign = window.FrontdoorAttribution?.getUtmCampaign?.(); } catch {}
+      if (eventType === 'page_view' && !campaign) return;
+      fetch('https://analytics.frontdoor.health/event', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        keepalive: true,
+        body: JSON.stringify({
+          practice_slug: 'frontdoor-health', event_type: eventType,
+          page_path: location.pathname, session_id: form.dataset.analyticsSession,
+          utm_campaign: campaign, timestamp: new Date().toISOString(),
+        }),
+      }).catch(() => {});
+    }
+    trackOverview('page_view');
+    let started = false;
+    document.getElementById('practice-overview').addEventListener('click', (event) => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      const link = event.currentTarget;
+      const player = document.createElement('video');
+      player.controls = true;
+      player.playsInline = true;
+      player.src = link.href;
+      player.poster = link.querySelector('img').src;
+      player.setAttribute('aria-label', 'FrontDoor Health website overview for mental health practices');
+      player.className = 'block h-full w-full';
+      player.addEventListener('playing', () => {
+        if (!started) {
+          started = true;
+          trackOverview('video_start');
+        }
+      }, { once: true });
+      player.addEventListener('error', () => {
+        const restoreFocus = document.activeElement === player;
+        link.querySelector('#video-retry').hidden = false;
+        player.replaceWith(link);
+        if (restoreFocus) link.focus();
+      }, { once: true });
+      link.replaceWith(player);
+      player.play().catch(() => {}); // Native controls remain available if autoplay is blocked.
+      player.focus();
+    });
+
+    const landingUtms = [...new URLSearchParams(window.location.search)]
+      .filter(([key, value]) => key.startsWith('utm_') && value);
+    const exampleCampaign = window.FrontdoorAttribution?.getUtmCampaign?.();
+    document.querySelectorAll('#examples article > a').forEach((link) => {
+      const url = new URL(link.href);
+      if (exampleCampaign) url.searchParams.set('utm_campaign', exampleCampaign);
+      // Explicit landing-page tags take priority over the example defaults and stored campaign.
+      for (const [key, value] of landingUtms) url.searchParams.set(key, value);
+      link.href = url.href;
+    });
+  </script>
+</MarketingLayout>

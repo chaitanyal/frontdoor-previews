@@ -405,6 +405,8 @@ test('@review-screenshots marketing pages and form states use local review captu
     ['home', 'index.html'], ['case-study', 'case-studies/drdronavalli/index.html'],
     ['about', 'about/index.html'], ['privacy', 'privacy/index.html'],
     ['case-studies', 'case-studies/index.html'], ['transformations', 'transformations/index.html'],
+    ['therapy-landing', 'therapy-website-design/index.html'],
+    ['psychiatry-landing', 'psychiatry-website-design/index.html'],
     ['404', '404.html'],
   ];
   for (const width of [390, 1440]) {

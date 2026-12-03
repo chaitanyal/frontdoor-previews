@@ -74,10 +74,11 @@
     const link = document.querySelector('.concept-notice a');
     if (!link) return;
 
+    const landingPages = ["mental-health-website-design", "therapy-website-design", "psychiatry-website-design"];
     const key = "fdh_preview_source_" + window.FRONTDOOR_PRACTICE_SLUG;
     let source = new URLSearchParams(window.location.search).get("preview_source");
     try {
-      if (source === "mental-health-website-design") {
+      if (landingPages.includes(source)) {
         window.sessionStorage.setItem(key, source);
       } else {
         source = window.sessionStorage.getItem(key);
@@ -85,8 +86,8 @@
     } catch (_error) {
       // The explicit source still works when session storage is unavailable.
     }
-    if (source === "mental-health-website-design") {
-      link.href = "https://frontdoor.health/mental-health-website-design/#contact";
+    if (landingPages.includes(source)) {
+      link.href = "https://frontdoor.health/" + source + "/#contact";
     }
   }
 

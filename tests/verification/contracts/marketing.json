@@ -2579,6 +2579,94 @@
       "ctaCounts": {}
     },
     {
+      "route": "/psychiatry-website-design/",
+      "outputFile": "psychiatry-website-design/index.html",
+      "title": "Psychiatry Website Design | FrontDoor Health",
+      "description": "Custom websites for psychiatrists and psychiatric nurse practitioners. Copywriting, design, launch, and maintenance. Request your free preview.",
+      "robots": null,
+      "canonical": "https://frontdoor.health/psychiatry-website-design/",
+      "openGraphUrls": {
+        "image": "https://frontdoor.health/assets/mental-health/westlake-desktop.webp",
+        "url": "https://frontdoor.health/psychiatry-website-design/"
+      },
+      "twitterUrls": {
+        "image": "https://frontdoor.health/assets/mental-health/westlake-desktop.webp"
+      },
+      "jsonLd": {
+        "count": 1,
+        "topLevelTypes": [
+          "Service"
+        ]
+      },
+      "localAssetUrls": [
+        "../",
+        "../assets/fonts/inter-latin.woff2",
+        "../assets/frontdoor-health-favicon.svg",
+        "../assets/frontdoor-health-logo.svg",
+        "../assets/marketing.css",
+        "../assets/mental-health/overview.webp",
+        "../assets/mental-health/westlake-desktop.webp",
+        "../previews/westlakepsychiatry/?preview_source=psychiatry-website-design&utm_source=frontdoor.health&utm_medium=referral&utm_campaign=psychiatry-website-design&utm_content=westlakepsychiatry",
+        "../privacy/",
+        "/shared/attribution.js",
+        "/shared/google-ads.js"
+      ],
+      "runtimeScripts": [
+        "https://unpkg.com/lucide@latest",
+        "https://challenges.cloudflare.com/turnstile/v0/api.js",
+        "/shared/attribution.js",
+        "/shared/google-ads.js",
+        "https://www.googletagmanager.com/gtag/js?id=AW-18297020270",
+        "https://www.googletagmanager.com/gtm.js?id=GTM-M5ZHPXVX"
+      ],
+      "inlineScriptCount": 4,
+      "ctaCounts": {}
+    },
+    {
+      "route": "/therapy-website-design/",
+      "outputFile": "therapy-website-design/index.html",
+      "title": "Therapy Website Design | FrontDoor Health",
+      "description": "Custom websites for therapists, counselors, and psychologists. Copywriting, design, launch, and maintenance. Request your free preview.",
+      "robots": null,
+      "canonical": "https://frontdoor.health/therapy-website-design/",
+      "openGraphUrls": {
+        "image": "https://frontdoor.health/assets/mental-health/maya-desktop.webp",
+        "url": "https://frontdoor.health/therapy-website-design/"
+      },
+      "twitterUrls": {
+        "image": "https://frontdoor.health/assets/mental-health/maya-desktop.webp"
+      },
+      "jsonLd": {
+        "count": 1,
+        "topLevelTypes": [
+          "Service"
+        ]
+      },
+      "localAssetUrls": [
+        "../",
+        "../assets/fonts/inter-latin.woff2",
+        "../assets/frontdoor-health-favicon.svg",
+        "../assets/frontdoor-health-logo.svg",
+        "../assets/marketing.css",
+        "../assets/mental-health/maya-desktop.webp",
+        "../assets/mental-health/overview.webp",
+        "../previews/mayabennett/?preview_source=therapy-website-design&utm_source=frontdoor.health&utm_medium=referral&utm_campaign=therapy-website-design&utm_content=mayabennett",
+        "../privacy/",
+        "/shared/attribution.js",
+        "/shared/google-ads.js"
+      ],
+      "runtimeScripts": [
+        "https://unpkg.com/lucide@latest",
+        "https://challenges.cloudflare.com/turnstile/v0/api.js",
+        "/shared/attribution.js",
+        "/shared/google-ads.js",
+        "https://www.googletagmanager.com/gtag/js?id=AW-18297020270",
+        "https://www.googletagmanager.com/gtm.js?id=GTM-M5ZHPXVX"
+      ],
+      "inlineScriptCount": 4,
+      "ctaCounts": {}
+    },
+    {
       "route": "/transformations/",
       "outputFile": "transformations/index.html",
       "title": "Transformations | FrontDoor Health",
@@ -2773,11 +2861,13 @@
     "previews/westlakepsychiatry/treatment/spravato/index.html",
     "previews/westlakepsychiatry/treatment/tms/index.html",
     "privacy/index.html",
+    "psychiatry-website-design/index.html",
     "robots.txt",
     "shared/analytics.js",
     "shared/attribution.js",
     "shared/google-ads.js",
     "sitemap.xml",
+    "therapy-website-design/index.html",
     "transformations/index.html"
   ],
   "headers": "/previews/centexmh/*\n  X-Robots-Tag: noindex, nofollow\n/previews/mariposa/*\n  X-Robots-Tag: noindex, nofollow\n/previews/mayabennett/*\n  X-Robots-Tag: noindex, nofollow\n/previews/nicolebreck/*\n  X-Robots-Tag: noindex, nofollow\n/previews/northhillspsychiatry/*\n  X-Robots-Tag: noindex, nofollow\n/previews/northwestpsychiatry/*\n  X-Robots-Tag: noindex, nofollow\n/previews/westlakepsychiatry/*\n  X-Robots-Tag: noindex, nofollow",
@@ -2789,6 +2879,8 @@
     "https://frontdoor.health/case-studies/drdronavalli/",
     "https://frontdoor.health/mental-health-website-design/",
     "https://frontdoor.health/privacy/",
+    "https://frontdoor.health/psychiatry-website-design/",
+    "https://frontdoor.health/therapy-website-design/",
     "https://frontdoor.health/transformations/"
   ]
 }

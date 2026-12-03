@@ -92,6 +92,8 @@ test.describe.serial('Astro verification foundation', () => {
       'case-studies/drdronavalli/',
       'mental-health-website-design/',
       'privacy/',
+      'psychiatry-website-design/',
+      'therapy-website-design/',
       'transformations/',
     ]);
     expect(readFileSync(path.join(marketingRoot, 'sitemap.xml'), 'utf8')).toBe(
