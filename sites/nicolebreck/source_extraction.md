@@ -41,12 +41,14 @@ All originals remain in [the supplied assessment folder](../../assessments/nicol
 
 - **S20:** User approved the streamlined four-paragraph provider biography on 2026-12-04. Adult work has a separate paragraph; parenting limits/follow-through carries forward S19. Existing training, confidentiality and appropriate breaks from weekly sessions remain. This is an editorial revision, not a new service or care-policy claim.
 
+- **S21:** Nicole’s email supplied by the user on 2026-12-04 identifies her direct number as 917-403-5445 and distinguishes it from Psychology Today’s masked number. The user explicitly authorized publishing the direct number on the website. This supersedes the earlier S1/S2 website phone number.
+
 ## Field Evidence Ledger
 
 | Field | Proposed value | Status | Source | Observed | Notes |
 |---|---|---|---|---|---|
 | Identity | Nicole Breck, LCSW; clinical social worker | corroborated | S1, S2, S3 | 2026-11-30 | Use short interview name; no physician classification |
-| Contact | (917) 791-4094; nicolebreck@gmail.com | confirmed | S1; phone matches S2 | 2026-11-30 | Public practice contact supplied |
+| Contact | (917) 403-5445; nicolebreck@gmail.com | confirmed | S21 (phone); S1 (email) | 2026-12-04 | User approved publishing Nicole’s direct number instead of the directory’s masked number |
 | Address | 96 Fifth Avenue, #1K, New York, NY 10011 | confirmed | S1, S2 | 2026-11-30 | Ignore old S3 address and S2 secondary ZIP-only listing |
 | Hours | Monday–Friday, 11 AM–8 PM | confirmed | S1 | 2026-11-30 | S8 confirms Saturday–Sunday closed |
 | Payment | Private pay; $200/session, approximately one hour; superbills available | confirmed | S1 | 2026-11-30 | Explicit requested transition overrides S2; no carrier listings |
