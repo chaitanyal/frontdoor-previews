@@ -38,6 +38,15 @@ test('enabled care options appear in the practice overview', () => {
   assert.match(overview(practiceLlms({ careOptions: {} }, 'https://example.com')), /services and appointments and contact/);
 });
 
+test('payment information takes precedence over a short session description', () => {
+  const config = { financialPolicy: {
+    paymentModel: 'cash_only', summary: 'about one hour',
+    contactForRatesMessage: 'Private pay; monthly superbills are available.',
+  } };
+  assert.match(practiceLlms(config, 'https://example.com'), /- Payment: Private pay; monthly superbills are available\./);
+  assert.doesNotMatch(practiceLlms(config, 'https://example.com'), /- Payment: about one hour/);
+});
+
 test('availability and telehealth summaries use explicit practice facts, not provider defaults', () => {
   const config = { practice: {}, providers: [{ slug: 'example', name: 'Example Provider', telehealthOverride: true }] };
   assert.doesNotMatch(practiceLlms(config, 'https://example.com'), /- Accepting new patients:|- Telehealth:/);

@@ -128,7 +128,7 @@ export function practiceLlms(config, siteUrl) {
   const financialMode = financialSectionMode(config);
   const paymentSummary = financialMode === 'insurance'
     ? config.insurance?.summary || policy.summary || paymentSummaries[policy.paymentModel]
-    : policy.summary || paymentSummaries[policy.paymentModel];
+    : policy.contactForRatesMessage || policy.summary || paymentSummaries[policy.paymentModel];
   if (financialMode && paymentSummary) {
     lines.push(`- Payment: ${markdownText(paymentSummary)}`);
   }
