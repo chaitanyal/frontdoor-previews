@@ -39,6 +39,8 @@ All originals remain in [the supplied assessment folder](../../assessments/nicol
 
 - **S19:** Nicole’s feedback supplied by the user on 2026-12-04 requests more visible adult care, particularly adults over 40 navigating high-stress jobs and relationships, plus parent work on setting limits and maintaining them. The user approved four proposed copy changes: an inclusive hero headline and introduction, a work/relationships/midlife-led Adults card, clear limits and follow-through in the Children & teens card, and an equally weighted provider biography. “Midlife” is audience framing, not an age restriction; no new appointment type or treatment method is asserted.
 
+- **S20:** User approved the streamlined four-paragraph provider biography on 2026-12-04. Adult work has a separate paragraph; parenting limits/follow-through carries forward S19. Existing training, confidentiality and appropriate breaks from weekly sessions remain. This is an editorial revision, not a new service or care-policy claim.
+
 ## Field Evidence Ledger
 
 | Field | Proposed value | Status | Source | Observed | Notes |
