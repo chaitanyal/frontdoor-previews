@@ -40,8 +40,8 @@
       { "image": "./images/hero/shoreline-v2.webp", "width": 1536 }
     ],
     "imageAlt": "A translucent green wave breaking gently over wet sand",
-    "title": "Therapy for children and families.",
-    "copy": "Nicole Breck, LCSW, offers in-person psychotherapy for children, teens, families, adults and couples. Her work includes children’s emotional and behavioral concerns, relationships and life transitions. Sessions take place at her Fifth Avenue office, with weekday appointments into the evening.",
+    "title": "Therapy for children, families and adults.",
+    "copy": "Nicole Breck, LCSW, offers in-person psychotherapy near Union Square. She works with children and parents on emotional and behavioral concerns, and with adults and couples navigating demanding careers, relationship difficulties and life transitions. Weekday appointments extend into the evening.",
     "primaryCta": "Contact Nicole",
     "secondaryCta": "About Nicole"
   },
@@ -86,7 +86,7 @@
       "bioParagraphs": [
         "When a familiar pattern keeps getting in the way, it can be hard to see another possibility. I work with clients to recognize self-defeating patterns, step back from immediate difficulties, and explore what they can change—and what is outside their control.",
         "I work with children experiencing behavioral difficulties, depression, anxiety, family problems and transitions. Parents are involved in children’s treatment, including concerns around screen use. With teens, parent involvement is generally more limited. I exchange feedback with parents while respecting the young person’s confidentiality.",
-        "My background includes work on an inpatient child psychiatry unit and postgraduate training in psychoanalytic psychotherapy, eating disorders, addictive and compulsive behaviors, and divorce mediation. My practice focuses on children and families, while also supporting adults and couples through relationship difficulties, recovery, and demanding work and life transitions.",
+        "My background includes work on an inpatient child psychiatry unit and postgraduate training in psychoanalytic psychotherapy, eating disorders, addictive and compulsive behaviors, and divorce mediation. I work with children, families, adults and couples. With adults, this includes the pressures of high-stress jobs, relationship difficulties, recovery and changes in midlife.",
         "Therapy is a place to develop perspective and consider different ways of responding. I encourage a break from weekly sessions when appropriate, with room to use what you have learned in everyday life."
       ],
       "heroTrustItems": [
@@ -241,7 +241,7 @@
     "items": [
       {
         "heading": "Children & teens",
-        "summary": "Therapy for children and teens, from elementary through high school, addressing behavioral concerns, anxiety, depression and family transitions. Parents participate in children’s care, with less involvement for teens."
+        "summary": "Therapy for children and teens, from elementary through high school, addressing behavioral concerns, anxiety, depression and family transitions. Work with parents includes setting clear limits and following through, including around screen use. Parent involvement is generally more limited with teens."
       },
       {
         "heading": "Families & couples",
@@ -249,7 +249,7 @@
       },
       {
         "heading": "Adults",
-        "summary": "Individual therapy for eating concerns, addiction and recovery, and the pressures of demanding careers."
+        "summary": "Therapy for the pressures of demanding work, recurring relationship difficulties and changes in midlife. Nicole also works with eating concerns, addiction and recovery."
       }
     ]
   },

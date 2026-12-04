@@ -37,6 +37,8 @@ All originals remain in [the supplied assessment folder](../../assessments/nicol
 
 - **S18:** User-approved homepage/share title on 2026-12-02: “Nicole Breck, LCSW | Psychotherapy near Union Square, NYC”. [Building manager’s listing](https://www.solil.com/wp-content/uploads/2024/11/96-Fifth-Avenue-P01M.pdf) places 96 Fifth Avenue between East 14th and East 15th Streets; [CityRealty](https://www.cityrealty.com/nyc/flatiron-union-square/mayfair-fifth-96-fifth-avenue/6688) identifies the building with Flatiron/Union Square. “Near Union Square” describes the office location, not a practice-wide service area.
 
+- **S19:** Nicole’s feedback supplied by the user on 2026-12-04 requests more visible adult care, particularly adults over 40 navigating high-stress jobs and relationships, plus parent work on setting limits and maintaining them. The user approved four proposed copy changes: an inclusive hero headline and introduction, a work/relationships/midlife-led Adults card, clear limits and follow-through in the Children & teens card, and an equally weighted provider biography. “Midlife” is audience framing, not an age restriction; no new appointment type or treatment method is asserted.
+
 ## Field Evidence Ledger
 
 | Field | Proposed value | Status | Source | Observed | Notes |
@@ -100,7 +102,7 @@ Use S17, Nicole’s supplied reading-nook image, for the office section. S6, the
 
 ## Content and SEO Migration
 
-S1 says this is the first website. No existing blog or site archive appears in supplied materials. No blog migration scope established. Homepage targets child/family therapy in New York; provider page describes Nicole's background and approach rather than duplicating the local-search title.
+S1 says this is the first website. No existing blog or site archive appears in supplied materials. No blog migration scope established. Homepage gives children, families and adults equal visibility, including work and relationship pressures in midlife (S19); provider page describes Nicole's background and approach rather than duplicating the local-search title.
 
 ## Conflicts or Uncertainty
 
