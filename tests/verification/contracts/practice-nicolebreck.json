@@ -6,14 +6,14 @@
       "outputFile": "index.html",
       "title": "Nicole Breck, LCSW | Psychotherapy near Union Square, NYC",
       "description": "In-person therapy with Nicole Breck, LCSW, for children, teens, families, couples and adults in New York City. Private-pay sessions at 96 Fifth Avenue.",
-      "robots": "noindex, nofollow",
-      "canonical": "https://frontdoor.health/previews/nicolebreck/",
+      "robots": null,
+      "canonical": "https://nicolebreck.com/",
       "openGraphUrls": {
-        "image": "https://frontdoor.health/previews/nicolebreck/images/social/solo-portrait.webp",
-        "url": "https://frontdoor.health/previews/nicolebreck/"
+        "image": "https://nicolebreck.com/images/social/solo-portrait.webp",
+        "url": "https://nicolebreck.com/"
       },
       "twitterUrls": {
-        "image": "https://frontdoor.health/previews/nicolebreck/images/social/solo-portrait.webp"
+        "image": "https://nicolebreck.com/images/social/solo-portrait.webp"
       },
       "jsonLd": {
         "count": 3,
@@ -34,6 +34,7 @@
         "./images/hero/shoreline-v2.webp",
         "./images/office/reading-nook.webp",
         "./images/providers/nicole-breck-headshot-v1.webp",
+        "./llms.txt",
         "./privacy/",
         "./providers/nicole-breck/",
         "./terms/",
@@ -57,8 +58,8 @@
       "outputFile": "accessibility/index.html",
       "title": "Accessibility | Nicole Breck",
       "description": "Accessibility information for Nicole Breck.",
-      "robots": "noindex, nofollow",
-      "canonical": "https://frontdoor.health/previews/nicolebreck/accessibility/",
+      "robots": null,
+      "canonical": "https://nicolebreck.com/accessibility/",
       "openGraphUrls": {
         "image": null,
         "url": null
@@ -75,6 +76,7 @@
         "../assets/fonts/inter-latin.woff2",
         "../assets/fonts/newsreader-latin.woff2",
         "../assets/styles.css",
+        "../llms.txt",
         "../privacy/",
         "../terms/",
         "/shared/analytics.js",
@@ -92,8 +94,8 @@
       "outputFile": "privacy/index.html",
       "title": "Privacy | Nicole Breck",
       "description": "Privacy information for Nicole Breck.",
-      "robots": "noindex, nofollow",
-      "canonical": "https://frontdoor.health/previews/nicolebreck/privacy/",
+      "robots": null,
+      "canonical": "https://nicolebreck.com/privacy/",
       "openGraphUrls": {
         "image": null,
         "url": null
@@ -110,6 +112,7 @@
         "../assets/fonts/inter-latin.woff2",
         "../assets/fonts/newsreader-latin.woff2",
         "../assets/styles.css",
+        "../llms.txt",
         "../privacy/",
         "../terms/",
         "/shared/analytics.js",
@@ -127,14 +130,14 @@
       "outputFile": "providers/nicole-breck/index.html",
       "title": "About Nicole Breck, LCSW | Approach & Training",
       "description": "Learn about Nicole Breck’s psychotherapy approach, child psychiatry experience and postgraduate training. In-person sessions at 96 Fifth Avenue.",
-      "robots": "noindex, nofollow",
-      "canonical": "https://frontdoor.health/previews/nicolebreck/providers/nicole-breck/",
+      "robots": null,
+      "canonical": "https://nicolebreck.com/providers/nicole-breck/",
       "openGraphUrls": {
-        "image": "https://frontdoor.health/previews/nicolebreck/images/providers/nicole-breck-headshot-v1.webp",
-        "url": "https://frontdoor.health/previews/nicolebreck/providers/nicole-breck/"
+        "image": "https://nicolebreck.com/images/providers/nicole-breck-headshot-v1.webp",
+        "url": "https://nicolebreck.com/providers/nicole-breck/"
       },
       "twitterUrls": {
-        "image": "https://frontdoor.health/previews/nicolebreck/images/providers/nicole-breck-headshot-v1.webp"
+        "image": "https://nicolebreck.com/images/providers/nicole-breck-headshot-v1.webp"
       },
       "jsonLd": {
         "count": 3,
@@ -155,6 +158,7 @@
         "../../assets/fonts/newsreader-latin.woff2",
         "../../assets/styles.css",
         "../../images/providers/nicole-breck-headshot-v1.webp",
+        "../../llms.txt",
         "../../privacy/",
         "../../terms/",
         "/shared/analytics.js",
@@ -176,8 +180,8 @@
       "outputFile": "terms/index.html",
       "title": "Terms of Use | Nicole Breck",
       "description": "Terms of Use information for Nicole Breck.",
-      "robots": "noindex, nofollow",
-      "canonical": "https://frontdoor.health/previews/nicolebreck/terms/",
+      "robots": null,
+      "canonical": "https://nicolebreck.com/terms/",
       "openGraphUrls": {
         "image": null,
         "url": null
@@ -194,6 +198,7 @@
         "../assets/fonts/inter-latin.woff2",
         "../assets/fonts/newsreader-latin.woff2",
         "../assets/styles.css",
+        "../llms.txt",
         "../privacy/",
         "../terms/",
         "/shared/analytics.js",
@@ -208,7 +213,6 @@
     }
   ],
   "outputFiles": [
-    "_headers",
     "accessibility/index.html",
     "assets/fonts/inter-latin.woff2",
     "assets/fonts/newsreader-latin.woff2",
@@ -226,15 +230,23 @@
     "images/providers/nicole-breck-headshot-v1.webp",
     "images/social/solo-portrait.webp",
     "index.html",
+    "llms.txt",
     "privacy/index.html",
     "providers/nicole-breck/index.html",
     "robots.txt",
     "shared/analytics.js",
     "shared/attribution.js",
     "shared/google-ads.js",
+    "sitemap.xml",
     "terms/index.html"
   ],
-  "headers": "/*\n  X-Robots-Tag: noindex, nofollow",
-  "robots": "User-agent: *\nAllow: /\n\nSitemap: https://frontdoor.health/sitemap.xml",
-  "sitemapLocations": []
+  "headers": null,
+  "robots": "User-agent: *\nAllow: /\n\nSitemap: https://nicolebreck.com/sitemap.xml",
+  "sitemapLocations": [
+    "https://nicolebreck.com/",
+    "https://nicolebreck.com/accessibility/",
+    "https://nicolebreck.com/privacy/",
+    "https://nicolebreck.com/providers/nicole-breck/",
+    "https://nicolebreck.com/terms/"
+  ]
 }

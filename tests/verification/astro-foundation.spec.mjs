@@ -62,6 +62,11 @@ async function expectStaticFilePage(page, relativePath) {
 }
 
 function expectRuntimeCopies(target) {
+  if (target === 'marketing' || target === 'preview') {
+    expect(readFileSync(path.join(repoRoot, '.tmp', 'astro-dist', target, '_redirects'), 'utf8')).toBe(
+      readFileSync(path.join(repoRoot, 'shared', 'preview-redirects'), 'utf8'),
+    );
+  }
   for (const runtimeFile of ['analytics.js', 'attribution.js', 'google-ads.js']) {
     const source = readFileSync(path.join(repoRoot, 'shared', runtimeFile));
     const output = readFileSync(

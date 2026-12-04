@@ -146,6 +146,7 @@ export function practiceLlms(config, siteUrl) {
 
   const sectionDescriptions = {
     providers: 'provider profiles',
+    careOptions: 'services',
     careGuidance: 'when to seek care',
     conditions: 'areas of care',
     treatments: 'treatments',

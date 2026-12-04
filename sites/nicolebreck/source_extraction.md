@@ -45,6 +45,8 @@ All originals remain in [the supplied assessment folder](../../assessments/nicol
 
 - **S22:** User-approved emergency notice on 2026-12-04 adds 988 for mental-health crisis support and retains 911 for immediate danger or emergency medical attention. [NYC’s official guidance](https://access.nyc.gov/programs/nyc-988/) confirms the distinction. This is public crisis-resource information, not a claim that Nicole provides emergency care.
 
+- **S23:** User authorized launching the approved site at `https://nicolebreck.com` on 2026-12-04, with search indexing enabled. The domain was purchased by the user using Nicole’s registration email. The standalone site replaces its shared preview, with redirects retaining the old preview URLs.
+
 ## Field Evidence Ledger
 
 | Field | Proposed value | Status | Source | Observed | Notes |

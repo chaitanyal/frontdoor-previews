@@ -34,6 +34,10 @@ test('private-pay guides describe payment and enabled sections without implying 
     '- [Practice overview](https://example.com/): appointments and contact.');
 });
 
+test('enabled care options appear in the practice overview', () => {
+  assert.match(overview(practiceLlms({ careOptions: {} }, 'https://example.com')), /services and appointments and contact/);
+});
+
 test('availability and telehealth summaries use explicit practice facts, not provider defaults', () => {
   const config = { practice: {}, providers: [{ slug: 'example', name: 'Example Provider', telehealthOverride: true }] };
   assert.doesNotMatch(practiceLlms(config, 'https://example.com'), /- Accepting new patients:|- Telehealth:/);

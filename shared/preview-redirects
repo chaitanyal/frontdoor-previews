@@ -1,0 +1,3 @@
+/previews/nicolebreck https://nicolebreck.com/ 301
+/previews/nicolebreck/ https://nicolebreck.com/ 301
+/previews/nicolebreck/* https://nicolebreck.com/:splat 301

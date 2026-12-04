@@ -155,6 +155,10 @@ timed('shared CSS', () => {
   if (cssResult.status !== 0) process.exit(cssResult.status ?? 1);
 });
 const assetsStarted = performance.now();
+if (target !== 'practice') {
+  await mkdir(publicDir, { recursive: true });
+  await cp(path.join(repoRoot, 'shared', 'preview-redirects'), path.join(publicDir, '_redirects'));
+}
 if (target === 'marketing') {
   const { marketing, practice } = await loadMarketingData(repoRoot);
   await cp(

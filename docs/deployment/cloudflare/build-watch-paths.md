@@ -7,6 +7,7 @@ Applied October 3, 2026. Priority: avoid missed builds; accept unnecessary build
 | Project | Build command | Includes | Excludes | Build cache |
 | --- | --- | --- | --- | --- |
 | drdronavalli | `SITE_ID=drdronavalli npm run build:practice` | `*` | `docs/*`, `assessments/*` | Enabled |
+| nicolebreck | `SITE_ID=nicolebreck npm run build:practice` | `*` | `docs/*`, `assessments/*` | Enabled |
 | frontdoor-health | `npm run build:marketing` | `*` | `docs/*`, `assessments/*` | Enabled |
 | frontdoor-previews | `npm run build:preview:all` | `*` | `docs/*`, `assessments/*` | Enabled |
 
@@ -19,6 +20,10 @@ no test push, deployment, or post-deployment website check was performed.
 The checked-in [policy](build-watch-policy.json) records the intended settings.
 Cloudflare settings live outside Git: editing this JSON does not apply them.
 
+Added `nicolebreck` on December 4, 2026, with the same GitHub repository,
+automatic deployments from `main`, build image 3, watch paths, and build cache.
+Read back the saved source and build settings after creating the project.
+
 ## Directory boundary
 
 - `assessments/`: research, reports, retained screenshots, unused originals.
@@ -29,7 +34,7 @@ Cloudflare settings live outside Git: editing this JSON does not apply them.
 Builds include **every path except the two audited documentation/evidence trees**.
 New directories and unrecognized paths therefore trigger every project. Other
 practice edits, tests, Workers, root Markdown, lockfiles, scripts, Functions, and
-configuration still trigger all three projects. Do not translate the narrower
+configuration still trigger all four projects. Do not translate the narrower
 local verification selector into Pages watch rules: Tailwind scans practice HTML
 across sites, marketing publishes eligible previews and the featured practice,
 and production builds validate Worker configurations.
@@ -63,7 +68,7 @@ For each future Pages project using this repository:
    project API). Read back the source/build configuration and compare unrelated
    settings. Record the project/settings/date here.
 
-The validator checks three projects with 18 trigger cases each, all tracked paths
+The validator checks four projects with 18 trigger cases each, all tracked paths
 in source/build/publishing/check directories, configured asset references, and the
 last 80 commits using deletions and both rename sides. It validates our model of
 Cloudflare's documented matching rules, not a live Git webhook. Only one of the

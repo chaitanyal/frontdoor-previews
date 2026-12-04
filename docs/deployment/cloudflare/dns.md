@@ -99,6 +99,32 @@ analytics.frontdoor.health
 
 # Practice Websites
 
+## nicolebreck.com
+
+| Hostname | Service | Purpose |
+|-----------|----------|----------|
+| nicolebreck.com | Cloudflare Pages project `nicolebreck` | Production practice website |
+| www.nicolebreck.com | Proxied A record `192.0.2.1` | Redirect to apex domain |
+
+The Pages project builds `SITE_ID=nicolebreck npm run build:practice` from
+`chaitanyal/frontdoor-previews`, branch `main`, into `dist` on every matching push.
+The apex CNAME points to `nicolebreck.pages.dev`.
+
+The enabled Single Redirect `Redirect www to nicolebreck.com` matches
+`http.host eq "www.nicolebreck.com"` and redirects permanently to
+`concat("https://nicolebreck.com", http.request.uri.path)`, preserving the query string.
+`shared/preview-redirects` preserves old `/previews/nicolebreck/` links on the
+marketing and shared preview deployments, including nested paths.
+
+Production SEO uses `https://nicolebreck.com` for canonical URLs, structured data,
+social metadata, `sitemap.xml`, `robots.txt`, and `llms.txt`. Analytics accepts both
+the apex and www origins. Search Console setup remains separate from deployment.
+
+Registered December 4, 2026, with `nicolebreck@gmail.com`. Cloudflare requires
+registrant email verification; website deployment does not complete that step.
+
+---
+
 ## drdronavalli.com
 
 | Hostname | Service | Purpose |
@@ -238,6 +264,8 @@ Cloudflare D1
 | places.frontdoor.health | Cloudflare Worker |
 | drdronavalli.com | Cloudflare Pages |
 | www.drdronavalli.com | Redirect to drdronavalli.com |
+| nicolebreck.com | Cloudflare Pages project nicolebreck |
+| www.nicolebreck.com | Redirect to nicolebreck.com |
 | frontdoor-previews.pages.dev | Cloudflare Pages |
 
 ---
@@ -324,4 +352,4 @@ If rebuilding Cloudflare from scratch:
 
 # Last Updated
 
-2026-08-23
+2026-12-04

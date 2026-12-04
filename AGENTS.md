@@ -466,7 +466,7 @@ assertions omit extensive screenshots; use `--screenshots` for visual review.
 
 ## Cloudflare build-watch boundary
 
-All three current Pages projects include `*` and exclude only `docs/*` and
+All four current Pages projects include `*` and exclude only `docs/*` and
 `assessments/*`; unknown/new paths still trigger builds. Build caching is enabled.
 See [live policy and future-project setup](docs/deployment/cloudflare/build-watch-paths.md).
 Keep publishable inputs in `sites/`, `marketing/`, `shared/`, and `src/`. If new build

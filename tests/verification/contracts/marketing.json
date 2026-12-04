@@ -1360,211 +1360,6 @@
       "ctaCounts": {}
     },
     {
-      "route": "/previews/nicolebreck/",
-      "outputFile": "previews/nicolebreck/index.html",
-      "title": "Nicole Breck, LCSW | Psychotherapy near Union Square, NYC",
-      "description": "In-person therapy with Nicole Breck, LCSW, for children, teens, families, couples and adults in New York City. Private-pay sessions at 96 Fifth Avenue.",
-      "robots": "noindex, nofollow",
-      "canonical": "https://frontdoor.health/previews/nicolebreck/",
-      "openGraphUrls": {
-        "image": "https://frontdoor.health/previews/nicolebreck/images/social/solo-portrait.webp",
-        "url": "https://frontdoor.health/previews/nicolebreck/"
-      },
-      "twitterUrls": {
-        "image": "https://frontdoor.health/previews/nicolebreck/images/social/solo-portrait.webp"
-      },
-      "jsonLd": {
-        "count": 3,
-        "topLevelTypes": [
-          "MedicalClinic",
-          "Person",
-          "WebPage"
-        ]
-      },
-      "localAssetUrls": [
-        "./#contact",
-        "./#location",
-        "./#providers",
-        "./accessibility/",
-        "./assets/fonts/inter-latin.woff2",
-        "./assets/fonts/newsreader-latin.woff2",
-        "./assets/styles.css",
-        "./images/hero/shoreline-v2.webp",
-        "./images/office/reading-nook.webp",
-        "./images/providers/nicole-breck-headshot-v1.webp",
-        "./privacy/",
-        "./providers/nicole-breck/",
-        "./terms/",
-        "/shared/analytics.js",
-        "/shared/attribution.js"
-      ],
-      "runtimeScripts": [
-        "/shared/attribution.js",
-        "/shared/analytics.js",
-        "https://unpkg.com/lucide@latest"
-      ],
-      "inlineScriptCount": 8,
-      "ctaCounts": {
-        "directions": 1,
-        "email": 1,
-        "phone": 3
-      }
-    },
-    {
-      "route": "/previews/nicolebreck/accessibility/",
-      "outputFile": "previews/nicolebreck/accessibility/index.html",
-      "title": "Accessibility | Nicole Breck",
-      "description": "Accessibility information for Nicole Breck.",
-      "robots": "noindex, nofollow",
-      "canonical": "https://frontdoor.health/previews/nicolebreck/accessibility/",
-      "openGraphUrls": {
-        "image": null,
-        "url": null
-      },
-      "twitterUrls": {
-        "image": null
-      },
-      "jsonLd": {
-        "count": 0,
-        "topLevelTypes": []
-      },
-      "localAssetUrls": [
-        "../accessibility/",
-        "../assets/fonts/inter-latin.woff2",
-        "../assets/fonts/newsreader-latin.woff2",
-        "../assets/styles.css",
-        "../privacy/",
-        "../terms/",
-        "/shared/analytics.js",
-        "/shared/attribution.js"
-      ],
-      "runtimeScripts": [
-        "/shared/attribution.js",
-        "/shared/analytics.js"
-      ],
-      "inlineScriptCount": 1,
-      "ctaCounts": {}
-    },
-    {
-      "route": "/previews/nicolebreck/privacy/",
-      "outputFile": "previews/nicolebreck/privacy/index.html",
-      "title": "Privacy | Nicole Breck",
-      "description": "Privacy information for Nicole Breck.",
-      "robots": "noindex, nofollow",
-      "canonical": "https://frontdoor.health/previews/nicolebreck/privacy/",
-      "openGraphUrls": {
-        "image": null,
-        "url": null
-      },
-      "twitterUrls": {
-        "image": null
-      },
-      "jsonLd": {
-        "count": 0,
-        "topLevelTypes": []
-      },
-      "localAssetUrls": [
-        "../accessibility/",
-        "../assets/fonts/inter-latin.woff2",
-        "../assets/fonts/newsreader-latin.woff2",
-        "../assets/styles.css",
-        "../privacy/",
-        "../terms/",
-        "/shared/analytics.js",
-        "/shared/attribution.js"
-      ],
-      "runtimeScripts": [
-        "/shared/attribution.js",
-        "/shared/analytics.js"
-      ],
-      "inlineScriptCount": 1,
-      "ctaCounts": {}
-    },
-    {
-      "route": "/previews/nicolebreck/providers/nicole-breck/",
-      "outputFile": "previews/nicolebreck/providers/nicole-breck/index.html",
-      "title": "About Nicole Breck, LCSW | Approach & Training",
-      "description": "Learn about Nicole Breck’s psychotherapy approach, child psychiatry experience and postgraduate training. In-person sessions at 96 Fifth Avenue.",
-      "robots": "noindex, nofollow",
-      "canonical": "https://frontdoor.health/previews/nicolebreck/providers/nicole-breck/",
-      "openGraphUrls": {
-        "image": "https://frontdoor.health/previews/nicolebreck/images/providers/nicole-breck-headshot-v1.webp",
-        "url": "https://frontdoor.health/previews/nicolebreck/providers/nicole-breck/"
-      },
-      "twitterUrls": {
-        "image": "https://frontdoor.health/previews/nicolebreck/images/providers/nicole-breck-headshot-v1.webp"
-      },
-      "jsonLd": {
-        "count": 3,
-        "topLevelTypes": [
-          "BreadcrumbList",
-          "Person",
-          "WebPage"
-        ]
-      },
-      "localAssetUrls": [
-        "../../",
-        "../../#conditions",
-        "../../#contact",
-        "../../#location",
-        "../../#providers",
-        "../../accessibility/",
-        "../../assets/fonts/inter-latin.woff2",
-        "../../assets/fonts/newsreader-latin.woff2",
-        "../../assets/styles.css",
-        "../../images/providers/nicole-breck-headshot-v1.webp",
-        "../../privacy/",
-        "../../terms/",
-        "/shared/analytics.js",
-        "/shared/attribution.js"
-      ],
-      "runtimeScripts": [
-        "/shared/attribution.js",
-        "/shared/analytics.js",
-        "https://unpkg.com/lucide@latest"
-      ],
-      "inlineScriptCount": 7,
-      "ctaCounts": {
-        "email": 1,
-        "phone": 4
-      }
-    },
-    {
-      "route": "/previews/nicolebreck/terms/",
-      "outputFile": "previews/nicolebreck/terms/index.html",
-      "title": "Terms of Use | Nicole Breck",
-      "description": "Terms of Use information for Nicole Breck.",
-      "robots": "noindex, nofollow",
-      "canonical": "https://frontdoor.health/previews/nicolebreck/terms/",
-      "openGraphUrls": {
-        "image": null,
-        "url": null
-      },
-      "twitterUrls": {
-        "image": null
-      },
-      "jsonLd": {
-        "count": 0,
-        "topLevelTypes": []
-      },
-      "localAssetUrls": [
-        "../accessibility/",
-        "../assets/fonts/inter-latin.woff2",
-        "../assets/fonts/newsreader-latin.woff2",
-        "../assets/styles.css",
-        "../privacy/",
-        "../terms/",
-        "/shared/analytics.js",
-        "/shared/attribution.js"
-      ],
-      "runtimeScripts": [
-        "/shared/attribution.js",
-        "/shared/analytics.js"
-      ],
-      "inlineScriptCount": 1,
-      "ctaCounts": {}
-    },
-    {
       "route": "/previews/northhillspsychiatry/",
       "outputFile": "previews/northhillspsychiatry/index.html",
       "title": "North Hills Psychiatry | Psychiatric Care in North Austin",
@@ -2703,6 +2498,7 @@
   "outputFiles": [
     "404.html",
     "_headers",
+    "_redirects",
     "about/index.html",
     "assets/featured-practice/dronavalli-after-comparison.webp",
     "assets/featured-practice/dronavalli-before-comparison.webp",
@@ -2792,26 +2588,6 @@
     "previews/mayabennett/privacy/index.html",
     "previews/mayabennett/providers/maya-bennett/index.html",
     "previews/mayabennett/terms/index.html",
-    "previews/nicolebreck/accessibility/index.html",
-    "previews/nicolebreck/assets/fonts/inter-latin.woff2",
-    "previews/nicolebreck/assets/fonts/newsreader-latin.woff2",
-    "previews/nicolebreck/assets/styles.css",
-    "previews/nicolebreck/images/hero/96-fifth-avenue-1200.webp",
-    "previews/nicolebreck/images/hero/96-fifth-avenue-480.webp",
-    "previews/nicolebreck/images/hero/96-fifth-avenue-800.webp",
-    "previews/nicolebreck/images/hero/96-fifth-avenue.webp",
-    "previews/nicolebreck/images/hero/shoreline-v2-1200.webp",
-    "previews/nicolebreck/images/hero/shoreline-v2-480.webp",
-    "previews/nicolebreck/images/hero/shoreline-v2-800.webp",
-    "previews/nicolebreck/images/hero/shoreline-v2.webp",
-    "previews/nicolebreck/images/office/96-fifth-avenue.webp",
-    "previews/nicolebreck/images/office/reading-nook.webp",
-    "previews/nicolebreck/images/providers/nicole-breck-headshot-v1.webp",
-    "previews/nicolebreck/images/social/solo-portrait.webp",
-    "previews/nicolebreck/index.html",
-    "previews/nicolebreck/privacy/index.html",
-    "previews/nicolebreck/providers/nicole-breck/index.html",
-    "previews/nicolebreck/terms/index.html",
     "previews/northhillspsychiatry/accessibility/index.html",
     "previews/northhillspsychiatry/assets/fonts/inter-latin.woff2",
     "previews/northhillspsychiatry/assets/fonts/newsreader-latin.woff2",
@@ -2870,7 +2646,7 @@
     "therapy-website-design/index.html",
     "transformations/index.html"
   ],
-  "headers": "/previews/centexmh/*\n  X-Robots-Tag: noindex, nofollow\n/previews/mariposa/*\n  X-Robots-Tag: noindex, nofollow\n/previews/mayabennett/*\n  X-Robots-Tag: noindex, nofollow\n/previews/nicolebreck/*\n  X-Robots-Tag: noindex, nofollow\n/previews/northhillspsychiatry/*\n  X-Robots-Tag: noindex, nofollow\n/previews/northwestpsychiatry/*\n  X-Robots-Tag: noindex, nofollow\n/previews/westlakepsychiatry/*\n  X-Robots-Tag: noindex, nofollow",
+  "headers": "/previews/centexmh/*\n  X-Robots-Tag: noindex, nofollow\n/previews/mariposa/*\n  X-Robots-Tag: noindex, nofollow\n/previews/mayabennett/*\n  X-Robots-Tag: noindex, nofollow\n/previews/northhillspsychiatry/*\n  X-Robots-Tag: noindex, nofollow\n/previews/northwestpsychiatry/*\n  X-Robots-Tag: noindex, nofollow\n/previews/westlakepsychiatry/*\n  X-Robots-Tag: noindex, nofollow",
   "robots": "User-agent: *\nAllow: /\n\nSitemap: https://frontdoor.health/sitemap.xml",
   "sitemapLocations": [
     "https://frontdoor.health/",

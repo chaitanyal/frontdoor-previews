@@ -3,8 +3,8 @@ main = "src/index.ts"
 compatibility_date = "2026-06-06"
 
 [vars]
-ALLOWED_ORIGINS = "https://frontdoor.health,https://www.frontdoor.health,https://drdronavalli.com,https://www.drdronavalli.com"
-ALLOWED_PRACTICE_SLUGS = "frontdoor-health,drdronavalli,mariposa,mayabennett,northhillspsychiatry,northwestpsychiatry,centexmh,westlakepsychiatry"
+ALLOWED_ORIGINS = "https://frontdoor.health,https://www.frontdoor.health,https://drdronavalli.com,https://www.drdronavalli.com,https://nicolebreck.com,https://www.nicolebreck.com"
+ALLOWED_PRACTICE_SLUGS = "frontdoor-health,drdronavalli,mariposa,mayabennett,nicolebreck,northhillspsychiatry,northwestpsychiatry,centexmh,westlakepsychiatry"
 
 [[ratelimits]]
 name = "RATE_LIMITER"
