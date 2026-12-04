@@ -26,6 +26,21 @@
       "postalCode": "10011",
       "addressCountry": "US"
     },
+    "geo": {
+      "latitude": 40.73666,
+      "longitude": -73.99364
+    },
+    "serviceArea": {
+      "regionLabel": "Manhattan",
+      "communities": [
+        { "name": "Alphabet City", "region": "NY" },
+        { "name": "East Village", "region": "NY" },
+        { "name": "Gramercy Park", "region": "NY" },
+        { "name": "Greenwich Village", "region": "NY" },
+        { "name": "Kips Bay", "region": "NY" },
+        { "name": "NoHo", "region": "NY" }
+      ]
+    },
     "socialLinks": [],
     "disableExternalActionLinksInPreview": true,
     "emergencyNotice": "For mental-health crisis support, call or text 988. If you are in immediate danger or need emergency medical attention, call 911.",

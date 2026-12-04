@@ -1,0 +1,20 @@
+{
+  "source": "https://www.cityrealty.com/nyc/flatiron-union-square/mayfair-fifth-96-fifth-avenue/6688",
+  "observed": "2026-12-04",
+  "excerpt": {
+    "@type": "ApartmentComplex",
+    "name": "Mayfair Fifth",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "96 Fifth Avenue",
+      "addressLocality": "New York",
+      "addressRegion": "NY",
+      "postalCode": "10011"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 40.73666,
+      "longitude": -73.99364
+    }
+  }
+}

@@ -47,6 +47,10 @@ All originals remain in [the supplied assessment folder](../../assessments/nicol
 
 - **S23:** User authorized launching the approved site at `https://nicolebreck.com` on 2026-12-04, with search indexing enabled. The domain was purchased by the user using Nicole’s registration email. The standalone site replaces its shared preview, with redirects retaining the old preview URLs.
 
+- **S24:** User-supplied [Psychology Today location/service-area screenshot](../../assessments/nicolebreck/sources/service-area-psychology-today-2026-12-04.png), supplied on 2026-12-04 with authorization to add neighborhood service areas. Publish Alphabet City, East Village, Gramercy Park, Greenwich Village, Kips Bay and NoHo under Manhattan, using the existing six-community configuration. The screenshot also lists the broader Lower Manhattan area. Do not treat the secondary ZIP-only listing as a second office or restore the directory’s masked phone number.
+
+- **S25:** [CityRealty’s Mayfair Fifth building listing](https://www.cityrealty.com/nyc/flatiron-union-square/mayfair-fifth-96-fifth-avenue/6688), retrieved on 2026-12-04, publishes `GeoCoordinates` latitude `40.73666`, longitude `-73.99364` for 96 Fifth Avenue; [retained address/coordinate excerpt](../../assessments/nicolebreck/sources/building-map-coordinates-2026-12-04.json). These are building-level map coordinates, not an independently surveyed suite entrance. The user authorized adding geographic coordinates and service-area metadata.
+
 ## Field Evidence Ledger
 
 | Field | Proposed value | Status | Source | Observed | Notes |
@@ -54,6 +58,8 @@ All originals remain in [the supplied assessment folder](../../assessments/nicol
 | Identity | Nicole Breck, LCSW; clinical social worker | corroborated | S1, S2, S3 | 2026-11-30 | Use short interview name; no physician classification |
 | Contact | (917) 403-5445; nicolebreck@gmail.com | confirmed | S21 (phone); S1 (email) | 2026-12-04 | User approved publishing Nicole’s direct number instead of the directory’s masked number |
 | Address | 96 Fifth Avenue, #1K, New York, NY 10011 | confirmed | S1, S2 | 2026-11-30 | Ignore old S3 address and S2 secondary ZIP-only listing |
+| Building coordinates | 40.73666, -73.99364 | corroborated | S25 | 2026-12-04 | Building-level map point for the confirmed office address |
+| Service area | Manhattan; Alphabet City, East Village, Gramercy Park, Greenwich Village, Kips Bay, NoHo | confirmed | S24 | 2026-12-04 | User-authorized directory service areas; no additional office is asserted |
 | Hours | Monday–Friday, 11 AM–8 PM | confirmed | S1 | 2026-11-30 | S8 confirms Saturday–Sunday closed |
 | Payment | Private pay; $200/session, approximately one hour; superbills available | confirmed | S1 | 2026-11-30 | Explicit requested transition overrides S2; no carrier listings |
 | Couples fee | Same general session fee used, separate rate omitted | conflicting | S1 vs S2 ($250 couples) | 2026-11-30 | S1 says $200/session; confirm type-specific fees before launch |
