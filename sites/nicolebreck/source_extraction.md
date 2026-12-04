@@ -43,6 +43,8 @@ All originals remain in [the supplied assessment folder](../../assessments/nicol
 
 - **S21:** Nicole’s email supplied by the user on 2026-12-04 identifies her direct number as 917-403-5445 and distinguishes it from Psychology Today’s masked number. The user explicitly authorized publishing the direct number on the website. This supersedes the earlier S1/S2 website phone number.
 
+- **S22:** User-approved emergency notice on 2026-12-04 adds 988 for mental-health crisis support and retains 911 for immediate danger or emergency medical attention. [NYC’s official guidance](https://access.nyc.gov/programs/nyc-988/) confirms the distinction. This is public crisis-resource information, not a claim that Nicole provides emergency care.
+
 ## Field Evidence Ledger
 
 | Field | Proposed value | Status | Source | Observed | Notes |
