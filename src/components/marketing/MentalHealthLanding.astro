@@ -8,47 +8,36 @@ import { loadMarketingData, marketingCanonical } from '../../lib/marketing-data.
 const { marketing } = await loadMarketingData(process.cwd());
 // Shares the existing offer and form across specialty-specific ad landing pages.
 // Therapy and psychiatry show launched client work alongside the video examples.
-const { audience = 'mental-health' } = Astro.props;
-const specialtyLanding = audience !== 'mental-health';
+const { audience } = Astro.props;
 const route = `${audience}-website-design`;
 const specialty = audience === 'psychiatry' ? 'Psychiatry' : 'Mental Health';
 const heading = audience === 'therapy' ? 'Website design for therapists and psychologists'
-  : audience === 'psychiatry' ? 'Website design for psychiatry practices'
-  : 'Custom website for your mental health practice';
+  : 'Website design for psychiatry practices';
 const introduction = audience === 'therapy'
   ? 'Help prospective clients understand your approach, fees, and how to request a consultation.'
-  : audience === 'psychiatry'
-  ? 'Help patients understand your services, clinicians, insurance, and how to request an appointment.'
-  : 'Turn website visits into appointment requests. Help patients find clear answers about services, fees, and insurance before they call.';
+  : 'Help patients understand your services, clinicians, insurance, and how to request an appointment.';
 const title = audience === 'therapy' ? 'Therapy Website Design | FrontDoor Health'
-  : audience === 'psychiatry' ? 'Psychiatry Website Design | FrontDoor Health'
-  : 'Custom Website for Your Mental Health Practice | FrontDoor Health';
+  : 'Psychiatry Website Design | FrontDoor Health';
 const description = audience === 'therapy'
   ? 'Custom websites for therapists, counselors, and psychologists. Copywriting, design, launch, and maintenance. Request your free preview.'
-  : audience === 'psychiatry'
-  ? 'Custom websites for psychiatrists and psychiatric nurse practitioners. Copywriting, design, launch, and maintenance. Request your free preview.'
-  : 'Get a custom website for your mental health practice. FrontDoor Health handles copy, design, launch, and maintenance. Request your free preview.';
+  : 'Custom websites for psychiatrists and psychiatric nurse practitioners. Copywriting, design, launch, and maintenance. Request your free preview.';
 const canonical = marketingCanonical(marketing, route);
-const allExamples = [
-  {
+const example = audience === 'therapy'
+  ? {
     name: 'Maya Bennett Psychology',
     label: 'Solo Practice',
     slug: 'mayabennett',
     image: 'maya-desktop.webp',
     alt: 'Maya Bennett Psychology homepage with a quiet landscape and an introduction to the practice’s approach to therapy.',
-    description: 'Meet Dr. Bennett, explore her approach, and check fees before requesting a consultation.',
-  },
-  {
+  }
+  : {
     name: 'Westlake Psychiatry & Therapy',
     label: 'Group Practice',
     slug: 'westlakepsychiatry',
     image: 'westlake-desktop.webp',
     alt: 'Westlake Psychiatry & Therapy website introducing psychiatry, therapy, and a multidisciplinary care team.',
-    description: 'Meet the team, compare services, and check insurance before requesting an appointment.',
-  },
-];
-const examples = audience === 'therapy' ? [allExamples[0]] : audience === 'psychiatry' ? [allExamples[1]] : allExamples;
-const psychiatryDemoCta = 'Explore the psychiatry group demo';
+  };
+const demoCta = audience === 'therapy' ? 'Explore the solo practice' : 'Explore the psychiatry group demo';
 const nicoleWebsite = 'https://nicolebreck.com/';
 const clientSites = [
   {
@@ -68,7 +57,7 @@ const clientSites = [
 ];
 if (audience === 'psychiatry') clientSites.reverse();
 const examplesHeading = audience === 'therapy' ? 'Explore a therapy practice website'
-  : audience === 'psychiatry' ? 'Explore a psychiatry practice website' : 'Explore solo and group practice websites';
+  : 'Explore a psychiatry practice website';
 const plans = [
   { name: 'Solo practice', price: '$2,000', scope: 'Up to 5 pages, including your clinician profile and services.' },
   { name: 'Group practice', price: '$5,000', scope: 'Team directory, up to 5 clinician profiles, and up to 12 pages.' },
@@ -82,9 +71,7 @@ const faqs = [
   ['What if I want changes after seeing the preview?', 'We encourage feedback. It’s essential to making sure the website accurately reflects your practice. The preview gives you something concrete to react to, so you can point to what feels right and what you’d like us to change. The preview is free, with no commitment.'],
   ['Can you help if I’m opening a new practice?', 'Yes. We can start with a conversation about your practice and help you choose a domain.'],
   ['Can you replace my website and keep my domain?', 'Yes. You can keep your existing web address, and we’ll handle connecting it to your new site. We’ll reuse as much of your current content as we can and confirm which patient links should carry over.'],
-  ['Can patients keep using our current scheduling tools and portal?', audience === 'mental-health'
-    ? 'Yes. We’ll confirm which tools you use and connect your existing EHR portal, scheduling, intake, and payment tools to your new website.'
-    : 'Yes. You keep your existing tools. We add links to your patient portal, scheduling, intake, and payment pages.'],
+  ['Can patients keep using our current scheduling tools and portal?', 'Yes. You keep your existing tools. We add links to your patient portal, scheduling, intake, and payment pages.'],
   ['How do you make the website accessible?', 'We design for accessibility from the start, with readable text, clear contrast, keyboard navigation, and headings that help screen reader users find their way.'],
   ['When will my website be ready?', 'Your free preview will be ready one week after we talk and confirm the key details. Once you approve it, we can usually launch within another week if you don’t need major changes.'],
   ['What if a clinician joins or leaves after launch?', 'We can update clinician profiles and your team directory. We’ll confirm what ongoing maintenance covers before launch.'],
@@ -96,8 +83,8 @@ const faqs = [
   bodyClass="bg-warm-50 font-sans text-slate-950 antialiased"
   canonical={canonical}
   description={description}
-  image={new URL(`/assets/mental-health/${examples[0].image}`, canonical).toString()}
-  imageAlt={examples[0].alt}
+  image={new URL(`/assets/mental-health/${example.image}`, canonical).toString()}
+  imageAlt={example.alt}
   includeGoogleAdsConversion
   includeLucide
   includeTurnstile
@@ -122,18 +109,12 @@ const faqs = [
           <h1 class="text-[2.65rem] font-bold leading-[1.06] tracking-tight md:text-6xl lg:text-[4rem]">{heading}</h1>
           <p class="mt-6 max-w-xl text-lg leading-8 text-slate-600">{introduction}</p>
           <p class="mt-4 max-w-xl text-base font-semibold leading-7 text-slate-700">We write copy, design, and launch your site. You review and approve.</p>
-          <div class:list={['flex flex-col gap-3 sm:items-start', specialtyLanding ? 'mt-6' : 'mt-8']}>
+          <div class="flex flex-col gap-3 sm:items-start mt-6">
             <a href="#contact" class="inline-flex justify-center rounded-2xl bg-brand-700 px-6 py-3.5 font-semibold text-white shadow-sm hover:bg-brand-900">{previewCta}</a>
-            {specialtyLanding ? (
-              <>
-                <p class="max-w-md text-sm leading-6 text-slate-600">We’ll email you to set up a 30-minute call. Your preview is free, and you decide whether to launch.</p>
-                <a href={audience === 'therapy' ? nicoleWebsite : '#client-websites'} class="inline-flex min-h-[44px] items-center self-start text-sm font-semibold text-brand-700 underline underline-offset-4 hover:text-brand-900">
-                  {audience === 'therapy' ? 'See Nicole Breck’s live website' : 'See live client websites'}
-                </a>
-              </>
-            ) : (
-              <p class="text-sm leading-6 text-slate-600">Get a personalized website preview for your practice. No payment or commitment required.</p>
-            )}
+            <p class="max-w-md text-sm leading-6 text-slate-600">We’ll email you to set up a 30-minute call. Your preview is free, and you decide whether to launch.</p>
+            <a href={audience === 'therapy' ? nicoleWebsite : '#client-websites'} class="inline-flex min-h-[44px] items-center self-start text-sm font-semibold text-brand-700 underline underline-offset-4 hover:text-brand-900">
+              {audience === 'therapy' ? 'See Nicole Breck’s live website' : 'See live client websites'}
+            </a>
           </div>
         </div>
         <figure class="self-center lg:col-start-2 lg:row-start-1 lg:row-span-2">
@@ -149,72 +130,52 @@ const faqs = [
       </div>
     </section>
 
-    <section id="examples" class:list={['scroll-mt-16 px-5 pb-12 pt-8 lg:px-8 lg:pb-16 lg:pt-10', specialtyLanding ? 'border-t border-slate-200 bg-white' : 'bg-warm-100']}>
-      <div class:list={['mx-auto max-w-7xl', specialtyLanding && 'lg:grid lg:grid-cols-[2fr_3fr] lg:items-center lg:gap-12']}>
+    <section id="examples" class="scroll-mt-16 px-5 pb-12 pt-8 lg:px-8 lg:pb-16 lg:pt-10 border-t border-slate-200 bg-white">
+      <div class="mx-auto max-w-7xl lg:grid lg:grid-cols-[2fr_3fr] lg:items-center lg:gap-12">
         <div class="max-w-3xl">
           <h2 class="text-3xl font-bold leading-tight tracking-tight md:text-5xl">{examplesHeading}</h2>
-          {specialtyLanding ? (
-            <p class="mt-4 text-lg leading-8 text-slate-600">{audience === 'therapy'
-              ? 'Click through the demo to see how a solo therapist can explain their approach, share fees, and help clients request a consultation.'
-              : 'Click through the demo to see how a psychiatry group can introduce its clinicians, explain insurance, and help patients request an appointment.'}</p>
-          ) : (
-            <>
-              <p class="mt-3 text-sm leading-6 text-slate-600">Built for therapists, counselors, psychologists, psychiatrists, and psychiatric nurse practitioners.</p>
-              <p class="mt-4 text-lg leading-8 text-slate-600">See how a FrontDoor site answers the questions patients often call about: What do you treat? What does it cost? How do I get started?</p>
-            </>
-          )}
+          <p class="mt-4 text-lg leading-8 text-slate-600">{audience === 'therapy'
+            ? 'Click through the demo to see how a solo therapist can explain their approach, share fees, and help clients request a consultation.'
+            : 'Click through the demo to see how a psychiatry group can introduce its clinicians, explain insurance, and help patients request an appointment.'}</p>
         </div>
-        <div class:list={['mt-6 grid gap-6 lg:gap-8', specialtyLanding ? 'lg:mt-0' : 'lg:mt-10', examples.length > 1 ? 'md:grid-cols-2' : 'max-w-4xl']}>
-          {examples.map((example) => (
-            <article class="min-w-0 overflow-hidden rounded-[28px] border border-slate-200 bg-warm-50">
-              <a href={`../previews/${example.slug}/?preview_source=${route}&utm_source=frontdoor.health&utm_medium=referral&utm_campaign=${route}&utm_content=${example.slug}`} class="group block rounded-[28px] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-inset focus-visible:ring-brand-700" aria-label={`${audience === 'psychiatry' ? psychiatryDemoCta : `Explore the ${example.label.toLowerCase()}`}: ${example.name}`}>
-                <div class:list={['bg-warm-200 p-4 sm:p-6', !specialtyLanding && 'border-b border-slate-200']}>
-                  <div class="mb-4 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-                    <p class="text-sm font-semibold uppercase tracking-wide text-sage-700">{specialtyLanding ? `Interactive Demo · ${example.label}` : example.label}</p>
-                    <span class="inline-flex min-h-[44px] items-center gap-2 text-sm font-semibold text-brand-700 group-hover:text-brand-900"><span class="underline decoration-brand-700/30 underline-offset-4">{audience === 'psychiatry' ? psychiatryDemoCta : `Explore the ${example.label.toLowerCase()}`}</span> <span aria-hidden="true">→</span></span>
-                  </div>
-                  <img src={`../assets/mental-health/${example.image}`} width="1440" height="1000" alt={example.alt} loading="lazy" class="w-full rounded-lg border border-slate-200 shadow-sm" />
+        <div class="mt-6 grid gap-6 lg:gap-8 lg:mt-0 max-w-4xl">
+          <article class="min-w-0 overflow-hidden rounded-[28px] border border-slate-200 bg-warm-50">
+            <a href={`../previews/${example.slug}/?preview_source=${route}&utm_source=frontdoor.health&utm_medium=referral&utm_campaign=${route}&utm_content=${example.slug}`} class="group block rounded-[28px] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-inset focus-visible:ring-brand-700" aria-label={`${demoCta}: ${example.name}`}>
+              <div class="bg-warm-200 p-4 sm:p-6">
+                <div class="mb-4 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+                  <p class="text-sm font-semibold uppercase tracking-wide text-sage-700">Interactive Demo · {example.label}</p>
+                  <span class="inline-flex min-h-[44px] items-center gap-2 text-sm font-semibold text-brand-700 group-hover:text-brand-900"><span class="underline decoration-brand-700/30 underline-offset-4">{demoCta}</span> <span aria-hidden="true">→</span></span>
                 </div>
-                {!specialtyLanding && (
-                  <div class="p-6 sm:p-8">
-                    <h3 class="text-2xl font-bold tracking-tight">{example.name}</h3>
-                    <p class="mt-4 text-base leading-7 text-slate-600">{example.description}</p>
-                  </div>
-                )}
-              </a>
-            </article>
-          ))}
+                <img src={`../assets/mental-health/${example.image}`} width="1440" height="1000" alt={example.alt} loading="lazy" class="w-full rounded-lg border border-slate-200 shadow-sm" />
+              </div>
+            </a>
+          </article>
         </div>
-        {!specialtyLanding && (
-          <a href="#contact" class="mt-8 inline-flex justify-center rounded-2xl bg-brand-700 px-6 py-3.5 font-semibold text-white hover:bg-brand-900">{previewCta}</a>
-        )}
       </div>
     </section>
 
-    {specialtyLanding && (
-      <section id="client-websites" class="scroll-mt-16 bg-warm-50 px-5 py-12 lg:px-8 lg:py-16" aria-labelledby="client-websites-title">
-        <div class="mx-auto max-w-7xl">
-          <h2 id="client-websites-title" class="text-3xl font-bold leading-tight tracking-tight md:text-5xl">Live client websites</h2>
-          <div class="mt-6 grid gap-5 md:grid-cols-2 lg:mt-8">
-            {clientSites.map((client) => (
-              <article class="flex flex-col rounded-2xl border border-slate-200 bg-white p-6 lg:p-8">
-                <h3 class="text-xl font-bold tracking-tight md:text-2xl">{client.name}</h3>
-                <p class="mt-3 text-base leading-7 text-slate-600">{client.description}</p>
-                <a href={client.url} class="mt-auto inline-flex min-h-[44px] items-center gap-2 self-start pt-3 font-semibold text-brand-700 underline decoration-brand-700/30 underline-offset-4 hover:text-brand-900">
-                  {client.linkText} <span aria-hidden="true">→</span>
+    <section id="client-websites" class="scroll-mt-16 bg-warm-50 px-5 py-12 lg:px-8 lg:py-16" aria-labelledby="client-websites-title">
+      <div class="mx-auto max-w-7xl">
+        <h2 id="client-websites-title" class="text-3xl font-bold leading-tight tracking-tight md:text-5xl">Live client websites</h2>
+        <div class="mt-6 grid gap-5 md:grid-cols-2 lg:mt-8">
+          {clientSites.map((client) => (
+            <article class="flex flex-col rounded-2xl border border-slate-200 bg-white p-6 lg:p-8">
+              <h3 class="text-xl font-bold tracking-tight md:text-2xl">{client.name}</h3>
+              <p class="mt-3 text-base leading-7 text-slate-600">{client.description}</p>
+              <a href={client.url} class="mt-auto inline-flex min-h-[44px] items-center gap-2 self-start pt-3 font-semibold text-brand-700 underline decoration-brand-700/30 underline-offset-4 hover:text-brand-900">
+                {client.linkText} <span aria-hidden="true">→</span>
+              </a>
+              {client.liveSite && (
+                <a href={client.liveSite} class="inline-flex min-h-[44px] items-center self-start text-sm font-semibold text-slate-600 underline underline-offset-4 hover:text-brand-900">
+                  {client.liveSiteLinkText}
                 </a>
-                {client.liveSite && (
-                  <a href={client.liveSite} class="inline-flex min-h-[44px] items-center self-start text-sm font-semibold text-slate-600 underline underline-offset-4 hover:text-brand-900">
-                    {client.liveSiteLinkText}
-                  </a>
-                )}
-              </article>
-            ))}
-          </div>
-          <a href="#contact" class="mt-6 inline-flex w-full justify-center rounded-2xl bg-brand-700 px-6 py-3.5 font-semibold text-white hover:bg-brand-900 sm:w-auto">{previewCta}</a>
+              )}
+            </article>
+          ))}
         </div>
-      </section>
-    )}
+        <a href="#contact" class="mt-6 inline-flex w-full justify-center rounded-2xl bg-brand-700 px-6 py-3.5 font-semibold text-white hover:bg-brand-900 sm:w-auto">{previewCta}</a>
+      </div>
+    </section>
 
     <section id="pricing" class="scroll-mt-16 bg-white px-5 py-12 lg:px-8 lg:py-20" aria-labelledby="pricing-title">
       <div class="mx-auto max-w-7xl">
@@ -252,28 +213,14 @@ const faqs = [
     <PreviewRequestForm
       compactOnMobile
       fixedSpecialty={specialty}
-      heading={audience === 'therapy' ? 'Get a free therapy website preview' : audience === 'psychiatry' ? 'Get a free psychiatry website preview' : 'Get a free website preview'}
+      heading={audience === 'therapy' ? 'Get a free therapy website preview' : 'Get a free psychiatry website preview'}
       showEyebrow={false}
       submitText={previewCta}
       successMessage="Thanks for requesting a preview. We’ll email you to confirm what you need before we build it."
     >
       <div slot="summary" class="mt-5 text-lg leading-8 text-blue-100">
-        {specialtyLanding ? (
-          <>
-            <p>Send your details and we’ll email you to set up a 30-minute call.</p>
-            <p class="mt-3">See your free preview within a week of confirming the details. You decide whether to launch.</p>
-          </>
-        ) : (
-          <>
-            <p>See your practice’s custom website before you commit.</p>
-            <ol class="mt-4 list-decimal space-y-3 pl-6">
-              <li><strong>A 30-minute conversation</strong> to learn about your practice.</li>
-              <li><strong>Your preview within a week</strong> once we talk and confirm the details.</li>
-              <li><strong>Launch when you’re ready.</strong> Approve your site and pay for your package. We’ll handle the launch.</li>
-            </ol>
-            <p class="mt-4">We’ll email you to arrange a conversation. No payment or commitment required.</p>
-          </>
-        )}
+        <p>Send your details and we’ll email you to set up a 30-minute call.</p>
+        <p class="mt-3">See your free preview within a week of confirming the details. You decide whether to launch.</p>
       </div>
     </PreviewRequestForm>
 

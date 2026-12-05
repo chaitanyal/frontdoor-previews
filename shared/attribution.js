@@ -87,7 +87,8 @@
       // The explicit source still works when session storage is unavailable.
     }
     if (landingPages.includes(source)) {
-      link.href = "https://frontdoor.health/" + source + "/#contact";
+      const destination = source === "mental-health-website-design" ? "therapy-website-design" : source;
+      link.href = "https://frontdoor.health/" + destination + "/#contact";
     }
   }
 

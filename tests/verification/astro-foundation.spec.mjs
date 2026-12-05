@@ -63,8 +63,12 @@ async function expectStaticFilePage(page, relativePath) {
 
 function expectRuntimeCopies(target) {
   if (target === 'marketing' || target === 'preview') {
+    const previewRedirects = readFileSync(path.join(repoRoot, 'shared', 'preview-redirects'), 'utf8');
+    const marketingRedirects = target === 'marketing'
+      ? readFileSync(path.join(repoRoot, 'marketing', '_redirects'), 'utf8')
+      : '';
     expect(readFileSync(path.join(repoRoot, '.tmp', 'astro-dist', target, '_redirects'), 'utf8')).toBe(
-      readFileSync(path.join(repoRoot, 'shared', 'preview-redirects'), 'utf8'),
+      previewRedirects + marketingRedirects,
     );
   }
   for (const runtimeFile of ['analytics.js', 'attribution.js', 'google-ads.js']) {
@@ -95,7 +99,6 @@ test.describe.serial('Astro verification foundation', () => {
       'about/',
       'case-studies/',
       'case-studies/drdronavalli/',
-      'mental-health-website-design/',
       'privacy/',
       'psychiatry-website-design/',
       'therapy-website-design/',

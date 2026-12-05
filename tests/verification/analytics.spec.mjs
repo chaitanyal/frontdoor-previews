@@ -621,30 +621,34 @@ test('@analytics mental health examples carry all landing UTMs and retain campai
     utm_source: 'google', utm_medium: 'cpc', utm_campaign: UTM_CAMPAIGN,
     utm_content: 'therapy & counseling', utm_term: 'therapist website design', utm_custom: 'variant-a',
   };
-  for (const tags of [{}, incoming]) {
-    const params = new URLSearchParams({ utm_campaign: '', ...tags, unrelated: 'omit-me' });
-    await page.goto(`https://frontdoor.health/mental-health-website-design/?${params}`);
-    const expectedCampaign = tags.utm_campaign || 'mental-health-website-design';
-    for (const [index, slug] of ['mayabennett', 'westlakepsychiatry'].entries()) {
-      const url = new URL(await page.locator('#examples article > a').nth(index).getAttribute('href'), page.url());
-      await expect(page.locator('#examples article > a').nth(index)).toHaveAccessibleName(`Explore the ${index === 0 ? "solo" : "group"} practice: ${index === 0 ? "Maya Bennett Psychology" : "Westlake Psychiatry & Therapy"}`);
+  for (const [route, slug, accessibleName] of [
+    ['therapy-website-design', 'mayabennett', 'Explore the solo practice: Maya Bennett Psychology'],
+    ['psychiatry-website-design', 'westlakepsychiatry', 'Explore the psychiatry group demo: Westlake Psychiatry & Therapy'],
+  ]) {
+    for (const tags of [{}, incoming]) {
+      const params = new URLSearchParams({ utm_campaign: '', ...tags, unrelated: 'omit-me' });
+      await page.goto(`https://frontdoor.health/${route}/?${params}`);
+      const expectedCampaign = tags.utm_campaign || route;
+      const link = page.locator('#examples article > a');
+      const url = new URL(await link.getAttribute('href'), page.url());
+      await expect(link).toHaveAccessibleName(accessibleName);
       expect(url.pathname).toBe(`/previews/${slug}/`);
       expect(Object.fromEntries(url.searchParams)).toEqual({
-        preview_source: 'mental-health-website-design',
+        preview_source: route,
         utm_source: 'frontdoor.health', utm_medium: 'referral',
         utm_campaign: expectedCampaign, utm_content: slug, ...tags,
       });
+      const before = network.analyticsRequests.length;
+      await link.click();
+      await expect(page).toHaveURL(new RegExp(`/previews/${slug}/\\?`));
+      await expect.poll(() => network.analyticsRequests.length).toBe(before + 1);
+      expect(network.analyticsRequests.at(-1).payload).toMatchObject({
+        event: 'page_view', practice_slug: slug, utm_campaign: expectedCampaign,
+      });
+      await page.goto(`https://frontdoor.health/${route}/`);
+      const returningLink = new URL(await link.getAttribute('href'), page.url());
+      expect(returningLink.searchParams.get('utm_campaign')).toBe(expectedCampaign);
     }
-    const before = network.analyticsRequests.length;
-    await page.locator('#examples article > a').first().click();
-    await expect(page).toHaveURL(/\/previews\/mayabennett\/\?/);
-    await expect.poll(() => network.analyticsRequests.length).toBe(before + 1);
-    expect(network.analyticsRequests.at(-1).payload).toMatchObject({
-      event: 'page_view', practice_slug: 'mayabennett', utm_campaign: expectedCampaign,
-    });
-    await page.goto('https://frontdoor.health/mental-health-website-design/');
-    const returningLink = new URL(await page.locator('#examples article > a').first().getAttribute('href'), page.url());
-    expect(returningLink.searchParams.get('utm_campaign')).toBe(expectedCampaign);
   }
 });
 
@@ -691,12 +695,15 @@ test('@analytics examples return landing-page visitors to its form across nested
   const page = await context.newPage();
   await installDeterministicBrowser(page, { preventExternalNavigation: false });
   await installMockNetwork(page);
-  for (const slug of ['mayabennett', 'westlakepsychiatry']) {
+  for (const [slug, route, specialty] of [
+    ['mayabennett', 'therapy-website-design', 'Mental Health'],
+    ['westlakepsychiatry', 'psychiatry-website-design', 'Psychiatry'],
+  ]) {
     await page.goto(`https://frontdoor.health/previews/${slug}/`);
     await expect(page.locator('.concept-notice a')).toHaveAttribute('href', 'https://frontdoor.health/#contact');
-    await page.goto('https://frontdoor.health/mental-health-website-design/?utm_campaign=return-flow');
+    await page.goto(`https://frontdoor.health/${route}/?utm_campaign=return-flow`);
     await page.locator(`#examples article > a[href*="/previews/${slug}/"]`).click();
-    const destination = 'https://frontdoor.health/mental-health-website-design/#contact';
+    const destination = `https://frontdoor.health/${route}/#contact`;
     await expect(page.locator('.concept-notice a')).toHaveAttribute('href', destination);
     await page.goto(`https://frontdoor.health/previews/${slug}/privacy/`);
     await expect(page.locator('.concept-notice a')).toHaveAttribute('href', destination);
@@ -705,7 +712,7 @@ test('@analytics examples return landing-page visitors to its form across nested
     await page.locator('.concept-notice a').click();
     await expect(page).toHaveURL(destination);
     await expect(page.locator('#preview-request-form')).toBeVisible();
-    await expect(page.locator('#specialty')).toHaveValue('Mental Health');
+    await expect(page.locator('#specialty')).toHaveValue(specialty);
     expect(await page.evaluate(() => window.FrontdoorAttribution.getUtmCampaign())).toBe('return-flow');
   }
 });
@@ -719,7 +726,7 @@ test('@analytics explicit preview source routes without session storage and igno
   await installDeterministicBrowser(page);
   await installMockNetwork(page);
   await page.goto('https://frontdoor.health/previews/mayabennett/?preview_source=mental-health-website-design');
-  await expect(page.locator('.concept-notice a')).toHaveAttribute('href', 'https://frontdoor.health/mental-health-website-design/#contact');
+  await expect(page.locator('.concept-notice a')).toHaveAttribute('href', 'https://frontdoor.health/therapy-website-design/#contact');
   await page.goto('https://frontdoor.health/previews/mayabennett/?preview_source=https://untrusted.example/');
   await expect(page.locator('.concept-notice a')).toHaveAttribute('href', 'https://frontdoor.health/#contact');
 });
@@ -735,7 +742,7 @@ test('@analytics marketing forms cannot expose contact details through native GE
     page.on('request', request => {
       if (request.isNavigationRequest()) navigations.push(request);
     });
-    for (const route of ['/', '/mental-health-website-design/']) {
+    for (const route of ['/', '/therapy-website-design/']) {
       const url = `https://frontdoor.health${route}`;
       await page.goto(url);
       await expect(page.locator('#preview-request-form')).toHaveAttribute('method', 'post');
@@ -768,7 +775,7 @@ test('@analytics video failures are retryable and only playback counts toward th
     Object.defineProperty(HTMLVideoElement.prototype, 'src', {set() {}});
     HTMLMediaElement.prototype.play = async () => {};
   });
-  await page.goto('https://frontdoor.health/mental-health-website-design/?utm_campaign=video-test');
+  await page.goto('https://frontdoor.health/therapy-website-design/?utm_campaign=video-test');
   const poster = page.locator('#practice-overview');
   await poster.press('Enter');
   await page.locator('video').dispatchEvent('error');

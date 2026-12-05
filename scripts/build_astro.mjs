@@ -1,5 +1,5 @@
 import { existsSync } from 'node:fs';
-import { cp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
+import { appendFile, cp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
@@ -161,6 +161,7 @@ if (target !== 'practice') {
 }
 if (target === 'marketing') {
   const { marketing, practice } = await loadMarketingData(repoRoot);
+  await appendFile(path.join(publicDir, '_redirects'), await readFile(path.join(repoRoot, 'marketing', '_redirects')));
   await cp(
     path.join(repoRoot, 'marketing', 'assets'),
     path.join(publicDir, 'assets'),
