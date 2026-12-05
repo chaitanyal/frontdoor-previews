@@ -159,6 +159,9 @@ destination exists and every indexable page's discovery link resolves to the fil
 Many components already declare a `Props` interface. Document unusual semantics
 beside the relevant property rather than maintaining a second list of input types.
 
+Add `sites/<slug>/assets/favicon.svg` to link a practice favicon on every page.
+The normal practice and preview builds copy the file to the published assets.
+
 Astro renders these pages to static HTML. Explicit scripts provide interactions:
 email-copy buttons depend on `CopyEmailScript`, Lucide placeholders need icon
 initialization, and Google ratings and the preview-request form own browser handlers.

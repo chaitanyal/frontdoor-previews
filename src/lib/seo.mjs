@@ -91,6 +91,7 @@ export function socialMetadata(config, options = {}) {
     description,
     image: absoluteUrl(config, imageValue),
     imageAlt: options.imageAlt || homepageImage.imageAlt || title,
+    imageSource: imageValue,
     locale: config.seo?.locale || 'en_US',
     siteName: config.practice?.name || title,
     title,

@@ -31,6 +31,7 @@
         "./#patient-resources",
         "./#providers",
         "./accessibility/",
+        "./assets/favicon.svg",
         "./assets/fonts/inter-latin.woff2",
         "./assets/resources/asthama_test.pdf",
         "./assets/resources/cat_test_form.pdf",
@@ -84,6 +85,7 @@
       },
       "localAssetUrls": [
         "../accessibility/",
+        "../assets/favicon.svg",
         "../assets/fonts/inter-latin.woff2",
         "../assets/styles.css",
         "../llms.txt",
@@ -119,6 +121,7 @@
       },
       "localAssetUrls": [
         "../accessibility/",
+        "../assets/favicon.svg",
         "../assets/fonts/inter-latin.woff2",
         "../assets/styles.css",
         "../llms.txt",
@@ -166,6 +169,7 @@
         "../../#patient-resources",
         "../../#providers",
         "../../accessibility/",
+        "../../assets/favicon.svg",
         "../../assets/fonts/inter-latin.woff2",
         "../../assets/styles.css",
         "../../images/providers/goutham_dronavalli.webp",
@@ -208,6 +212,7 @@
       },
       "localAssetUrls": [
         "../accessibility/",
+        "../assets/favicon.svg",
         "../assets/fonts/inter-latin.woff2",
         "../assets/styles.css",
         "../llms.txt",
@@ -227,6 +232,7 @@
   "outputFiles": [
     "_redirects",
     "accessibility/index.html",
+    "assets/favicon.svg",
     "assets/fonts/inter-latin.woff2",
     "assets/resources/asthama_test.pdf",
     "assets/resources/cat_test_form.pdf",

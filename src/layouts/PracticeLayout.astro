@@ -5,8 +5,12 @@
  * Default slot is the body; named head/scripts slots extend the document.
  * All pages enable practice analytics; home/provider/directory/treatment enable Lucide.
  * Only indexable standalone practice builds link to their generated llms.txt.
+ * Practices with an assets/favicon.svg include it on every page.
+ * Open Graph dimensions come from the publishable image, including generated crops.
  * Fictional demos disclose their status on every page and omit clinical entity schemas.
  */
+import { existsSync } from 'node:fs';
+import path from 'node:path';
 import {
   robotsMeta,
   safeJsonLd,
@@ -15,6 +19,7 @@ import {
 } from '../lib/seo.mjs';
 import { themeCssProperties } from '../lib/themes.mjs';
 import { practiceAssetUrl } from '../lib/assets.mjs';
+import { imageDimensions } from '../lib/image-dimensions.mjs';
 
 interface Props {
   bodyClass?: string;
@@ -55,10 +60,21 @@ const social = socialMetadata(config, {
   type: socialType,
 });
 const robots = robotsMeta(config);
+const levelsToPracticeRoot = pagePath.split('/').filter(Boolean).length;
+const favicon = 'assets/favicon.svg';
+const faviconHref = existsSync(`sites/${config.practice.slug}/${favicon}`)
+  ? practiceAssetUrl(favicon, levelsToPracticeRoot)
+  : '';
 const llmsHref = process.env.FRONTDOOR_TARGET === 'practice' && config.seo?.allowIndexing === true
-  ? practiceAssetUrl('llms.txt', pagePath.split('/').filter(Boolean).length)
+  ? practiceAssetUrl('llms.txt', levelsToPracticeRoot)
   : '';
 const tracksPractice = ['home', 'provider', 'directory', 'treatment'].includes(pageKind);
+const practicePublicDir = process.env.FRONTDOOR_TARGET === 'practice'
+  ? process.env.FRONTDOOR_ASTRO_PUBLIC_DIR
+  : path.join(process.env.FRONTDOOR_ASTRO_PUBLIC_DIR, 'previews', config.practice.slug);
+const socialImageDimensions = tracksPractice && social.imageSource && !/^[a-z][a-z\d+.-]*:/i.test(social.imageSource)
+  ? await imageDimensions(path.join(practicePublicDir, social.imageSource))
+  : null;
 const practiceSlugScript =
   `window.FRONTDOOR_PRACTICE_SLUG = ${JSON.stringify(config.practice.slug)};`;
 const entityBlocks = !config.fictionalDemo && jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
@@ -81,6 +97,7 @@ const jsonLdBlocks = tracksPractice
     <meta name="description" content={social.description} />
     {robots && <meta name="robots" content={robots} />}
     {social.canonical && <link rel="canonical" href={social.canonical} />}
+    {faviconHref && <link rel="icon" type="image/svg+xml" href={faviconHref} />}
     {llmsHref && <link rel="describedby" type="text/markdown" href={llmsHref} />}
     {
       tracksPractice && (
@@ -94,6 +111,12 @@ const jsonLdBlocks = tracksPractice
           <meta property="og:site_name" content={social.siteName} />
           <meta property="og:locale" content={social.locale} />
           {social.image && <meta property="og:image" content={social.image} />}
+          {socialImageDimensions && (
+            <>
+              <meta property="og:image:width" content={socialImageDimensions.width} />
+              <meta property="og:image:height" content={socialImageDimensions.height} />
+            </>
+          )}
           {social.image && (
             <meta property="og:image:alt" content={social.imageAlt} />
           )}

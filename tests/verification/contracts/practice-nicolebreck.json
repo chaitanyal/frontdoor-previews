@@ -28,6 +28,7 @@
         "./#location",
         "./#providers",
         "./accessibility/",
+        "./assets/favicon.svg",
         "./assets/fonts/inter-latin.woff2",
         "./assets/fonts/newsreader-latin.woff2",
         "./assets/styles.css",
@@ -73,6 +74,7 @@
       },
       "localAssetUrls": [
         "../accessibility/",
+        "../assets/favicon.svg",
         "../assets/fonts/inter-latin.woff2",
         "../assets/fonts/newsreader-latin.woff2",
         "../assets/styles.css",
@@ -109,6 +111,7 @@
       },
       "localAssetUrls": [
         "../accessibility/",
+        "../assets/favicon.svg",
         "../assets/fonts/inter-latin.woff2",
         "../assets/fonts/newsreader-latin.woff2",
         "../assets/styles.css",
@@ -154,6 +157,7 @@
         "../../#location",
         "../../#providers",
         "../../accessibility/",
+        "../../assets/favicon.svg",
         "../../assets/fonts/inter-latin.woff2",
         "../../assets/fonts/newsreader-latin.woff2",
         "../../assets/styles.css",
@@ -195,6 +199,7 @@
       },
       "localAssetUrls": [
         "../accessibility/",
+        "../assets/favicon.svg",
         "../assets/fonts/inter-latin.woff2",
         "../assets/fonts/newsreader-latin.woff2",
         "../assets/styles.css",
@@ -214,6 +219,7 @@
   ],
   "outputFiles": [
     "accessibility/index.html",
+    "assets/favicon.svg",
     "assets/fonts/inter-latin.woff2",
     "assets/fonts/newsreader-latin.woff2",
     "assets/styles.css",
