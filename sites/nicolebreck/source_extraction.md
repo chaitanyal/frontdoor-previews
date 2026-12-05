@@ -51,6 +51,9 @@ All originals remain in [the supplied assessment folder](../../assessments/nicol
 
 - **S25:** [CityRealty’s Mayfair Fifth building listing](https://www.cityrealty.com/nyc/flatiron-union-square/mayfair-fifth-96-fifth-avenue/6688), retrieved on 2026-12-04, publishes `GeoCoordinates` latitude `40.73666`, longitude `-73.99364` for 96 Fifth Avenue; [retained address/coordinate excerpt](../../assessments/nicolebreck/sources/building-map-coordinates-2026-12-04.json). These are building-level map coordinates, not an independently surveyed suite entrance. The user authorized adding geographic coordinates and service-area metadata.
 
+- **S26:** User-supplied screenshot of the [NYSED license record](https://eservices.nysed.gov/professions/verification-search?licenseNumber=053191&professionCode=073), dated 2026-12-04, shows Nicole Anne Breck’s New York LCSW license 053191 and registration through 2029-01-31.
+- **S27:** The [CMS NPI Registry record](https://npiregistry.cms.hhs.gov/provider-view/1821160714) and CMS API identify Nicole Anne Breck as NPI 1821160714. The user authorized the registry link as a provider identity reference.
+
 ## Field Evidence Ledger
 
 | Field | Proposed value | Status | Source | Observed | Notes |
@@ -72,7 +75,8 @@ All originals remain in [the supplied assessment folder](../../assessments/nicol
 | New-patient status | New Patients Welcome | confirmed | S7 | 2026-11-30 | Explicit user update; practice and solo-provider availability set true |
 | Intake | Phone or email; Nicole follows up to arrange an intake session | confirmed | S1 | 2026-11-30 | No instant booking, free consultation or response-time promise |
 | Scheduling and portal URLs | None configured | confirmed | S1 | 2026-11-30 | No EHR or scheduling system |
-| Credentials | LCSW | corroborated | S2, S3 | 2026-11-30 | License number and current status not independently checked |
+| Credentials | New York LCSW license 053191 | confirmed | S26 | 2026-12-04 | Link the license number to NYSED on the provider biography |
+| Provider identity | Nicole Anne Breck, NPI 1821160714 | confirmed | S3, S27 | 2026-12-04 | Link the CMS record in provider structured data alongside Psychology Today |
 | Education | Connecticut College BA (1990); NYU MSW (1995) | confirmed | S1 | 2026-11-30 | S2 says NYU 1994; prefer interview, omit years in display |
 | Further training | Contemporary Freudian Society; White Institute; Center for Mediation and Training | confirmed | S1 | 2026-11-30 | Record certificates under education, not board certification |
 | Clinical background | Inpatient child psychiatry unit experience | confirmed | S1 | 2026-11-30 | Employer, dates, duration unknown; no current affiliation inferred |

@@ -102,7 +102,14 @@
         "I help children, families, adults and couples recognize patterns that keep them stuck and explore what they can change.",
         "With adults, my work includes the pressures of high-stress jobs, relationship difficulties, recovery and changes in midlife.",
         "I support children experiencing behavioral difficulties, depression, anxiety and family transitions. Work with parents includes setting clear limits and following through, including around screen use. Parents generally participate less in teens’ treatment, and I exchange feedback while respecting the young person’s confidentiality.",
-        "My background includes inpatient child psychiatry and postgraduate training in psychoanalytic psychotherapy, eating disorders, addictive and compulsive behaviors, and divorce mediation. When appropriate, I encourage breaks from weekly sessions so clients can use what they’ve learned in everyday life."
+        "My background includes inpatient child psychiatry and postgraduate training in psychoanalytic psychotherapy, eating disorders, addictive and compulsive behaviors, and divorce mediation. When appropriate, I encourage breaks from weekly sessions so clients can use what they’ve learned in everyday life.",
+        "New York LCSW license #053191"
+      ],
+      "bioLinks": [
+        {
+          "text": "New York LCSW license #053191",
+          "url": "https://eservices.nysed.gov/professions/verification-search?licenseNumber=053191&professionCode=073"
+        }
       ],
       "heroTrustItems": [
         "Psychoanalytic Training",
@@ -134,7 +141,8 @@
         "undergraduate": "Connecticut College"
       },
       "sameAs": [
-        "https://www.psychologytoday.com/us/therapists/nicole-a-breck-new-york-ny/62479"
+        "https://www.psychologytoday.com/us/therapists/nicole-a-breck-new-york-ny/62479",
+        "https://npiregistry.cms.hhs.gov/provider-view/1821160714"
       ],
       "acceptsNewPatients": true
     }
